@@ -1,0 +1,4026 @@
+[
+  {
+    "id": "CASE-2025-001",
+    "date": "2025-01-22",
+    "title": "President Donald Trump Grants Full Pardon to Silk Road Founder Ross Ulbricht",
+    "summary": "The Guardian reported that President Donald Trump issued a full and unconditional pardon to Ross Ulbricht, who had been serving a life sentence since 2015 for operating the Silk Road illicit online marketplace.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      },
+      {
+        "name": "Ross Ulbricht",
+        "role": "Founder, Silk Road"
+      }
+    ],
+    "organizations": [
+      "The White House",
+      "Department of Justice"
+    ],
+    "category": "pardons / clemency",
+    "status": "documented fact",
+    "status_basis": "President Trump granted a 'full and unconditional' presidential pardon to Ross Ulbricht — an official act of clemency that Trump confirmed he had signed, as reported by The Guardian.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/us-news/2025/jan/21/ross-ulbricht-silk-road-trump-pardon"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-002",
+    "date": "2025-02-09",
+    "title": "Administration Dismantling of United States Agency for International Development Bypassed Statutory Limits",
+    "summary": "ProPublica reported that internal records show Trump administration officials moved to shut down foreign assistance programs and dismantle the United States Agency for International Development despite legal warnings regarding statutory authority.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      },
+      {
+        "name": "Elon Musk",
+        "role": "Senior Advisor, Department of Government Efficiency"
+      }
+    ],
+    "organizations": [
+      "United States Agency for International Development",
+      "Department of Government Efficiency",
+      "The White House"
+    ],
+    "category": "misuse of office",
+    "status": "allegation",
+    "status_basis": "ProPublica reported internal legal assessments and expert analysis stating officials risked violating federal appropriations and statutory organization laws.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/usaid-trump-musk-destruction-may-have-broken-law"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-003",
+    "date": "2025-02-10",
+    "title": "President Fires Ethics and Whistleblower Officials",
+    "summary": "Government Executive reported that President Donald Trump fired federal ethics and whistleblower protection leaders, including Office of Special Counsel head Hampton Dellinger.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      },
+      {
+        "name": "Hampton Dellinger",
+        "role": "Head, Office of Special Counsel"
+      }
+    ],
+    "organizations": [
+      "Office of Special Counsel",
+      "The White House"
+    ],
+    "category": "misuse of office",
+    "status": "documented fact",
+    "status_basis": "Government Executive reported on February 10, 2025 that President Trump fired federal ethics and whistleblower protection officials, including Office of Special Counsel head Hampton Dellinger.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Government Executive",
+        "url": "https://www.govexec.com/management/2025/02/ethics-and-whistleblower-officials-fired-trump/402887/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-004",
+    "date": "2025-02-11",
+    "title": "SpaceX Regulator at Federal Aviation Administration Placed Under Elon Musk Cost-Cutting Scrutiny",
+    "summary": "ProPublica reported that after the Federal Aviation Administration grounded Starship launches and proposed $633,000 in safety fines against Space Exploration Technologies Corporation, Chief Executive Officer Elon Musk assumed authority over federal deregulation and cuts through the Department of Government Efficiency.",
+    "persons": [
+      {
+        "name": "Elon Musk",
+        "role": "Senior Advisor, Department of Government Efficiency"
+      },
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "Space Exploration Technologies Corporation",
+      "Federal Aviation Administration",
+      "Department of Government Efficiency"
+    ],
+    "category": "conflict of interest",
+    "status": "allegation",
+    "status_basis": "ProPublica documented the regulatory enforcement history alongside Elon Musk's public threats against the Federal Aviation Administration while leading federal budget cuts.",
+    "amount_usd": 633000,
+    "amount_basis": "The Federal Aviation Administration had proposed $633,000 in safety fines against Space Exploration Technologies Corporation prior to the second term.",
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/elon-musk-spacex-doge-faa-ast-regulation-spaceflight-trump"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-005",
+    "date": "2025-02-18",
+    "title": "General Services Administration Appoints Tax-Shelter Promoter Battling Agency Over $4 Billion",
+    "summary": "ProPublica reported that Acting General Services Administration Administrator Stephen Ehikian appointed Frank Schuler IV as senior adviser despite his firm's active Tax Court battles with the Internal Revenue Service over $4 billion in disallowed deductions.",
+    "persons": [
+      {
+        "name": "Frank Schuler IV",
+        "role": "Senior Adviser, General Services Administration"
+      },
+      {
+        "name": "Stephen Ehikian",
+        "role": "Acting Administrator, General Services Administration"
+      }
+    ],
+    "organizations": [
+      "General Services Administration",
+      "Internal Revenue Service",
+      "Ornstein-Schuler"
+    ],
+    "category": "ethics violation",
+    "status": "documented fact",
+    "status_basis": "ProPublica verified Frank Schuler's appointment and ongoing court litigation over $4,000,000,000 in syndicated conservation easement tax deductions.",
+    "amount_usd": 4000000000,
+    "amount_basis": "ProPublica documented $4,000,000,000 in syndicated conservation easement tax deductions disallowed by the Internal Revenue Service and disputed in Tax Court. That figure is the aggregate of deductions claimed by clients of Frank Schuler's firm across their tax disputes — the clients' disputed deductions, not money held, spent, or received by Schuler himself or connected to his General Services Administration appointment.",
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/frank-schuler-gsa-doge-syndicated-conservation-easements-tax-scam"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-006",
+    "date": "2025-02-19",
+    "title": "Acting Deputy Attorney General Emil Bove Directs Dismissal of Mayor Eric Adams Corruption Case",
+    "summary": "The Guardian reported that Acting Deputy Attorney General Emil Bove directed career federal prosecutors to drop the corruption prosecution of New York City Mayor Eric Adams to secure municipal cooperation with administration immigration enforcement.",
+    "persons": [
+      {
+        "name": "Emil Bove",
+        "role": "Acting Deputy Attorney General"
+      },
+      {
+        "name": "Eric Adams",
+        "role": "Mayor of New York City"
+      },
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "Department of Justice",
+      "The White House"
+    ],
+    "category": "law enforcement interference",
+    "status": "documented fact",
+    "status_basis": "The Guardian documented the written Justice Department directives signed by Emil Bove and resulting resignations of career prosecutors.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/us-news/2025/feb/19/donald-trump-eric-adams-justice-department"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-007",
+    "date": "2025-02-27",
+    "title": "President Uses White House Leverage to Broker Professional Golfers Association Tour and Saudi-Backed Golf Deal",
+    "summary": "The Guardian reported that President Donald Trump used presidential meetings to pursue a merger between the Professional Golfers Association Tour and Saudi Arabia's Saudi-Backed Golf League league, whose tournaments generate direct commercial revenue for Trump-owned golf resorts.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "The White House",
+      "The Trump Organization",
+      "Saudi-Backed Golf League",
+      "Professional Golfers Association Tour"
+    ],
+    "category": "emoluments / foreign payments",
+    "status": "allegation",
+    "status_basis": "The Guardian reported on White House negotiations involving Saudi-backed Saudi-Backed Golf League officials and commercial ties to Trump Organization properties.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/commentisfree/2025/feb/27/trump-pga-liv-saudi-arabia"
+      },
+      {
+        "name": "NBC Sports",
+        "url": "https://www.nbcsports.com/golf/news/tiger-woods-pga-tour-commissioner-and-pif-governor-meeting-thursday-at-white-house-according-to-sources"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-008",
+    "date": "2025-03-05",
+    "title": "Civil Rights and Labor Coalitions Sue Elon Musk and Department of Government Efficiency",
+    "summary": "Campaign Legal Center filed suit on behalf of the Japanese American Citizens League, Sierra Club, Union of Concerned Scientists, and Organization of Chinese Americans Asian Pacific American Advocates alleging Elon Musk and the Department of Government Efficiency exercised unchecked unconstitutional authority.",
+    "persons": [
+      {
+        "name": "Elon Musk",
+        "role": "Senior Advisor, Department of Government Efficiency"
+      }
+    ],
+    "organizations": [
+      "Campaign Legal Center",
+      "Department of Government Efficiency",
+      "Sierra Club",
+      "Union of Concerned Scientists"
+    ],
+    "category": "other",
+    "status": "documented fact",
+    "status_basis": "Campaign Legal Center documented its March 5, 2025 federal lawsuit challenging the legal authority of Elon Musk and the Department of Government Efficiency; the filing itself is a matter of public record, while the lawsuit's claims remain unadjudicated allegations.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Campaign Legal Center",
+        "url": "https://campaignlegal.org/document/campaign-legal-center-sues-elon-musk-and-doge-exercising-unchecked-power-and-harming"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-009",
+    "date": "2025-03-05",
+    "title": "President Trump Files Two Personal Trademark Applications Before His Own Administration",
+    "summary": "Citizens for Responsibility and Ethics in Washington reported that on February 24, 2025, President Donald Trump filed two personal trademark applications with the United States Patent and Trademark Office for commercial merchandise and virtual goods.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "United States Patent and Trademark Office",
+      "Department of Commerce",
+      "The Trump Organization"
+    ],
+    "category": "misuse of office",
+    "status": "documented fact",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington cited public filings at the United States Patent and Trademark Office bearing the February 24, 2025 application dates.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/president-trump-applied-for-two-trademarks-from-his-own-administration/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-010",
+    "date": "2025-03-13",
+    "title": "Campaign Legal Center Files Transportation Ethics Complaint Against Elon Musk Over SpaceX Deals",
+    "summary": "Campaign Legal Center filed an ethics complaint with the Department of Transportation Office of Inspector General urging an investigation into whether Elon Musk violated federal conflict-of-interest laws in Federal Aviation Administration dealings.",
+    "persons": [
+      {
+        "name": "Elon Musk",
+        "role": "Senior Advisor, Department of Government Efficiency"
+      }
+    ],
+    "organizations": [
+      "Campaign Legal Center",
+      "Department of Transportation",
+      "Federal Aviation Administration",
+      "Space Exploration Technologies Corporation"
+    ],
+    "category": "ethics violation",
+    "status": "ongoing investigation",
+    "status_basis": "Campaign Legal Center formally filed its March 13, 2025 complaint with the Department of Transportation Office of Inspector General.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Campaign Legal Center",
+        "url": "https://campaignlegal.org/press-releases/campaign-legal-center-files-ethics-complaint-against-elon-musk-potentially-violating"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-011",
+    "date": "2025-03-14",
+    "title": "Insiders Reveal Nominal Administrator Amy Gleason Holds No Real Control Over Elon Musk Initiative",
+    "summary": "ProPublica reported that federal officials and meeting participants confirmed Amy Gleason served as acting administrator of the Department of Government Efficiency on paper while Elon Musk's top lieutenants exercised actual operational control.",
+    "persons": [
+      {
+        "name": "Amy Gleason",
+        "role": "Acting Administrator, Department of Government Efficiency"
+      },
+      {
+        "name": "Elon Musk",
+        "role": "Senior Advisor, Department of Government Efficiency"
+      }
+    ],
+    "organizations": [
+      "Department of Government Efficiency",
+      "The White House"
+    ],
+    "category": "other",
+    "status": "documented fact",
+    "status_basis": "ProPublica interviewed officials in internal meetings who described Amy Gleason as having 'little to no actual decision making' authority.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/doge-leadership-elon-musk-amy-gleason-trump-ethics-conflict-of-interest"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-012",
+    "date": "2025-03-26",
+    "title": "Delaware Court Records Reveal SpaceX Accepts Chinese Capital Via Cayman Islands Secrecy Hubs",
+    "summary": "ProPublica reported from previously unreported Delaware corporate litigation that defense contractor Space Exploration Technologies Corporation allows investors from China to purchase equity stakes when routed through Cayman Islands offshore vehicles.",
+    "persons": [
+      {
+        "name": "Elon Musk",
+        "role": "Chief Executive Officer, Space Exploration Technologies Corporation"
+      }
+    ],
+    "organizations": [
+      "Space Exploration Technologies Corporation",
+      "Department of Defense"
+    ],
+    "category": "other",
+    "status": "documented fact",
+    "status_basis": "ProPublica cited sworn December deposition testimony by SpaceX investor Iqbaljit Kahlon in Delaware Chancery proceedings.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/elon-musk-spacex-allows-china-investment-cayman-islands-secrecy"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-013",
+    "date": "2025-03-28",
+    "title": "Billionaires Including Elon Musk Pour Millions Into Record-Setting Wisconsin Supreme Court Race",
+    "summary": "ProPublica reported that following Wisconsin's 2015 campaign finance deregulation, billionaires including Elon Musk poured tens of millions of dollars into the 2025 Wisconsin Supreme Court election, making it the costliest judicial race in American history.",
+    "persons": [
+      {
+        "name": "Elon Musk",
+        "role": "Chief Executive Officer, Tesla and Space Exploration Technologies Corporation"
+      }
+    ],
+    "organizations": [
+      "Wisconsin Supreme Court",
+      "America Political Action Committee"
+    ],
+    "category": "campaign finance",
+    "status": "documented fact",
+    "status_basis": "ProPublica verified historic independent expenditure totals from Wisconsin campaign finance disclosures.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/wisconsin-supreme-court-race-most-expensive-us-history-elon-musk"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-014",
+    "date": "2025-03-28",
+    "title": "Major Law Firms Jenner and Block and WilmerHale Sue Over Punitive Presidential Executive Orders",
+    "summary": "The Guardian reported that law firms Jenner and Block and WilmerHale filed federal lawsuits seeking to block executive orders stripping attorney security clearances and halting government contracts with firms linked to Trump political opponents.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "Jenner and Block",
+      "WilmerHale",
+      "The White House",
+      "Department of Justice"
+    ],
+    "category": "retaliation / weaponization",
+    "status": "allegation",
+    "status_basis": "The Guardian summarized the federal complaints filed in Washington alleging unconstitutional retaliation against major legal practices.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/us-news/2025/mar/28/jenner-block-wilmerhale-law-firms-sue-trump"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-015",
+    "date": "2025-03-29",
+    "title": "President Grants Clemency to Ozy Media Co-Founder Carlos Watson Before Prison Surrender",
+    "summary": "The Guardian reported that hours before Carlos Watson was scheduled to begin serving a nearly ten-year federal fraud sentence, President Donald Trump granted him presidential clemency sparing him from imprisonment.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      },
+      {
+        "name": "Carlos Watson",
+        "role": "Co-Founder, Ozy Media"
+      }
+    ],
+    "organizations": [
+      "The White House",
+      "Ozy Media",
+      "Department of Justice"
+    ],
+    "category": "pardons / clemency",
+    "status": "documented fact",
+    "status_basis": "President Trump issued a formal presidential commutation — an official act of clemency — halting Carlos Watson's prison sentence hours before surrender, as documented by The Guardian.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/us-news/2025/mar/29/trump-clemency-ozy-media-co-founder-carlos-watson"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-016",
+    "date": "2025-04-02",
+    "title": "Federal Judge Dismisses Eric Adams Case Warning Justice Department Deal Smacks of Quid Pro Quo",
+    "summary": "The Guardian reported that a federal judge dismissed the corruption indictment against Mayor Eric Adams at the Justice Department's request while admonishing that Trump officials' push to drop charges 'smacks of a bargain' over immigration policy.",
+    "persons": [
+      {
+        "name": "Emil Bove",
+        "role": "Acting Deputy Attorney General"
+      },
+      {
+        "name": "Eric Adams",
+        "role": "Mayor of New York City"
+      }
+    ],
+    "organizations": [
+      "Department of Justice",
+      "United States District Court for the Southern District of New York"
+    ],
+    "category": "law enforcement interference",
+    "status": "court ruling",
+    "status_basis": "The Guardian quoted the federal court dismissal order stating the government's rationale 'smacks of a bargain' exchanging criminal dismissal for policy cooperation.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/us-news/2025/apr/02/eric-adams-corruption-case-dismissed"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-017",
+    "date": "2025-04-03",
+    "title": "Civil Liberties Groups Challenge Punitive Sanctions Against Perkins Coie, Jenner and Block, and WilmerHale",
+    "summary": "The American Civil Liberties Union of the District of Columbia documented federal litigation challenging President Trump's March 2025 executive orders targeting Perkins Coie, Jenner and Block, and WilmerHale for prior legal representation of political adversaries.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "American Civil Liberties Union of the District of Columbia",
+      "Perkins Coie",
+      "Jenner and Block",
+      "WilmerHale",
+      "Department of Justice"
+    ],
+    "category": "retaliation / weaponization",
+    "status": "ongoing investigation",
+    "status_basis": "American Civil Liberties Union case docket documented active federal court proceedings in the United States District Court for the District of Columbia.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "American Civil Liberties Union of the District of Columbia",
+        "url": "https://www.acludc.org/cases/perkins-coie-llp-v-us-department-justice-jenner-block-llp-v-us-dept-justice-wilmerhale-v/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-018",
+    "date": "2025-04-05",
+    "title": "Elon Musk Donated Starlink Service to White House Raising Federal Vendor Lock-In Concerns",
+    "summary": "ProPublica reported that Elon Musk donated Starlink satellite internet service to the White House, a tactic former federal procurement officials compared to historical free-trial maneuvers designed to lock agencies into paid contracts.",
+    "persons": [
+      {
+        "name": "Elon Musk",
+        "role": "Senior Advisor, Department of Government Efficiency"
+      }
+    ],
+    "organizations": [
+      "Starlink",
+      "Space Exploration Technologies Corporation",
+      "The White House"
+    ],
+    "category": "contracting / procurement",
+    "status": "allegation",
+    "status_basis": "ProPublica interviewed former procurement officials who warned the unvetted Starlink installation risked circumventing federal acquisition rules.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/elon-musk-starlink-trump-white-house-spacex-microsoft"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-019",
+    "date": "2025-04-17",
+    "title": "Administration Eyes Politically Connected Startup Ramp to Overhaul $700 Billion Federal Card System",
+    "summary": "ProPublica reported that Trump administration officials considered contracting with financial technology startup Ramp, backed by investors linked to Vice President James David Vance and Elon Musk, to overhaul the $700 billion SmartPay government payment program.",
+    "persons": [
+      {
+        "name": "James David Vance",
+        "role": "Vice President of the United States"
+      },
+      {
+        "name": "Elon Musk",
+        "role": "Senior Advisor, Department of Government Efficiency"
+      }
+    ],
+    "organizations": [
+      "General Services Administration",
+      "Ramp",
+      "Department of Government Efficiency"
+    ],
+    "category": "contracting / procurement",
+    "status": "allegation",
+    "status_basis": "ProPublica quoted procurement experts warning that steering SmartPay toward Ramp 'goes against all the normal contracting safeguards.'",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/trump-peter-thiel-ramp-gsa-smartpay-expense-payment-system"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-020",
+    "date": "2025-04-22",
+    "title": "Secrecy Over Tariff Exemptions Raises Concerns of Closed-Door Corporate Carve-Outs",
+    "summary": "ProPublica reported that the White House's refusal to publish criteria or recipients for tariff exclusions alarmed trade lawyers and lobbyists who warned politically connected firms could secure secret carve-outs.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "The White House",
+      "Office of the United States Trade Representative",
+      "Department of Commerce"
+    ],
+    "category": "other",
+    "status": "allegation",
+    "status_basis": "ProPublica examined official tariff exemption lists alongside interviews with trade experts noting complete opacity in selection standards.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/trump-tariffs-exemptions-pet-lobbyists-asbestos-confusion-secrecy"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-021",
+    "date": "2025-04-24",
+    "title": "Interim United States Attorney Ed Martin Ghostwrote Attacks Against Judge and Omitted Disclosures",
+    "summary": "ProPublica reported that court records showed Trump interim United States Attorney Ed Martin previously ghostwrote online attacks against an Illinois state judge and carried unresolved ethical and disclosure issues into federal office.",
+    "persons": [
+      {
+        "name": "Ed Martin",
+        "role": "Interim United States Attorney, District of Columbia"
+      },
+      {
+        "name": "John Barberis",
+        "role": "Illinois State Judge"
+      }
+    ],
+    "organizations": [
+      "Department of Justice",
+      "The White House"
+    ],
+    "category": "ethics violation",
+    "status": "documented fact",
+    "status_basis": "ProPublica reviewed Illinois court records and filings documenting Ed Martin's ghostwritten posts and undisclosed ethics matters.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/ed-martin-trump-interim-dc-us-attorney-secret-judge-attacks"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-022",
+    "date": "2025-04-24",
+    "title": "President Pardons Former Las Vegas Councilwoman Michele Fiore After Wire Fraud Conviction",
+    "summary": "The Nevada Independent reported that President Donald Trump pardoned former Las Vegas councilwoman and Republican figure Michele Fiore one month before she was scheduled to be sentenced on six counts of wire fraud and one count of conspiracy.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      },
+      {
+        "name": "Michele Fiore",
+        "role": "Former Las Vegas City Councilwoman"
+      }
+    ],
+    "organizations": [
+      "The White House",
+      "Department of Justice"
+    ],
+    "category": "pardons / clemency",
+    "status": "documented fact",
+    "status_basis": "The Nevada Independent confirmed President Trump issued a presidential pardon — an official act of clemency — clearing Michele Fiore following her federal jury conviction on wire fraud charges.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "The Nevada Independent",
+        "url": "https://thenevadaindependent.com/article/trump-pardons-fiore-clearing-former-las-vegas-councilwoman-after-fraud-conviction"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-023",
+    "date": "2025-05-01",
+    "title": "Citrix Gave $1 Million to Trump Inauguration Before Chief Executive Tom Krause Joined Treasury",
+    "summary": "Citizens for Responsibility and Ethics in Washington reported that Citrix Systems gave $1 million to Donald Trump's inaugural committee ten days before inauguration, after which parent Cloud Software Group chief executive Tom Krause assumed a senior Department of the Treasury technology role.",
+    "persons": [
+      {
+        "name": "Tom Krause",
+        "role": "Senior Advisor for Technology and Modernization, Department of the Treasury"
+      },
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "Citrix Systems Incorporated",
+      "Cloud Software Group",
+      "Department of the Treasury",
+      "Department of Government Efficiency"
+    ],
+    "category": "campaign finance",
+    "status": "documented fact",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington cross-referenced official inaugural donor disclosures with Tom Krause's subsequent Department of the Treasury appointment.",
+    "amount_usd": 1000000,
+    "amount_basis": "Inaugural committee disclosure documented a $1,000,000 contribution from Citrix Systems Incorporated ten days prior to inauguration.",
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/doge-associatess-company-gave-1-million-to-trumps-inauguration/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-024",
+    "date": "2025-05-07",
+    "title": "Department of Government Efficiency Aide Gavin Kliger Warned Over Conflicts Before Gutting Consumer Watchdog",
+    "summary": "ProPublica reported that federal ethics attorneys warned Department of Government Efficiency aide Gavin Kliger that he held prohibited stock investments and advised recusal before he assisted in firing staff at the Consumer Financial Protection Bureau.",
+    "persons": [
+      {
+        "name": "Gavin Kliger",
+        "role": "Aide, Department of Government Efficiency"
+      }
+    ],
+    "organizations": [
+      "Department of Government Efficiency",
+      "Consumer Financial Protection Bureau"
+    ],
+    "category": "conflict of interest",
+    "status": "documented fact",
+    "status_basis": "ProPublica verified through officials familiar with the counseling that ethics attorneys flagged prohibited holdings held by Gavin Kliger.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/cfpb-gavin-kliger-doge-conflict-of-interest-consumer-financial-protection-bureau"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-025",
+    "date": "2025-05-14",
+    "title": "Attorney General Pam Bondi Sold Over $1 Million in Trump Media Stock on Tariff Announcement Day",
+    "summary": "ProPublica reported that Office of Government Ethics disclosure forms show Attorney General Pam Bondi sold between $1 million and $5 million in Trump Media and Technology Group shares on April 2, 2025, the day President Trump unveiled tariffs that sent markets tumbling.",
+    "persons": [
+      {
+        "name": "Pam Bondi",
+        "role": "Attorney General of the United States"
+      },
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "Department of Justice",
+      "Trump Media and Technology Group",
+      "Office of Government Ethics"
+    ],
+    "category": "conflict of interest",
+    "status": "documented fact",
+    "status_basis": "ProPublica obtained official financial disclosure forms documenting Pam Bondi's April 2, 2025 sale of $1,000,001 to $5,000,000 in shares.",
+    "amount_usd": 1000001,
+    "amount_basis": "Pam Bondi's Office of Government Ethics filing disclosed stock sales valued between $1,000,001 and $5,000,000 on April 2, 2025.",
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/pam-bondi-trump-media-stock-tariffs"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-026",
+    "date": "2025-05-14",
+    "title": "Elon Musk Political Adviser Chris Young Served Simultaneously at Agency Regulating Musk Firms",
+    "summary": "ProPublica reported that court and financial records showed Chris Young earned between $100,001 and $1 million annually as a political adviser to Elon Musk while working inside the Department of Government Efficiency to dismantle the Consumer Financial Protection Bureau.",
+    "persons": [
+      {
+        "name": "Chris Young",
+        "role": "Political Adviser and Department of Government Efficiency Official"
+      },
+      {
+        "name": "Elon Musk",
+        "role": "Senior Advisor, Department of Government Efficiency"
+      }
+    ],
+    "organizations": [
+      "Department of Government Efficiency",
+      "Consumer Financial Protection Bureau",
+      "Tesla",
+      "X Corporation"
+    ],
+    "category": "conflict of interest",
+    "status": "documented fact",
+    "status_basis": "ProPublica cited federal court filings and Chris Young's financial disclosure documenting his concurrent compensation from Elon Musk.",
+    "amount_usd": 1000000,
+    "amount_basis": "Financial disclosure reviewed by ProPublica reported annual private compensation between $100,001 and $1,000,000.",
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/doge-elon-musk-chris-young-cfpb-tesla-x"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-027",
+    "date": "2025-05-15",
+    "title": "Department of State Pressured African Governments to Grant Licenses for Elon Musk Starlink",
+    "summary": "ProPublica reported that United States diplomats intervened on behalf of Elon Musk's Starlink satellite venture in five developing nations, including a 'maximum pressure' campaign across seven cabinet ministries in Gambia.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      },
+      {
+        "name": "Elon Musk",
+        "role": "Chief Executive Officer, Space Exploration Technologies Corporation"
+      },
+      {
+        "name": "Sharon Cromer",
+        "role": "United States Ambassador to Gambia"
+      }
+    ],
+    "organizations": [
+      "Department of State",
+      "Space Exploration Technologies Corporation",
+      "Starlink"
+    ],
+    "category": "misuse of office",
+    "status": "documented fact",
+    "status_basis": "ProPublica documented diplomatic meetings and internal communications in which United States embassy officials pressed foreign ministers to approve Starlink licensing.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/trump-musk-starlink-state-department-gambia-africa-pressure"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-028",
+    "date": "2025-05-19",
+    "title": "Transportation Secretary Sean Duffy Sold Dozens of Stocks Two Days Before Tariff Plan Announcement",
+    "summary": "ProPublica reported that Office of Government Ethics records show Transportation Secretary Sean Duffy sold between $75,000 and $600,000 in stocks across nearly three dozen companies on February 11, 2025, two days before President Trump announced reciprocal tariff plans.",
+    "persons": [
+      {
+        "name": "Sean Duffy",
+        "role": "Secretary of Transportation"
+      },
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "Department of Transportation",
+      "Office of Government Ethics"
+    ],
+    "category": "conflict of interest",
+    "status": "documented fact",
+    "status_basis": "ProPublica reviewed Sean Duffy's Office of Government Ethics transaction disclosures detailing February 11 and February 13, 2025 stock sales.",
+    "amount_usd": 600000,
+    "amount_basis": "Office of Government Ethics filings reported sales between $75,000 and $600,000 on February 11 plus up to $50,000 on February 13.",
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/sean-duffy-stock-sales-trump-tariffs"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-029",
+    "date": "2025-05-22",
+    "title": "More Than a Dozen Federal Officials Sold Equities Ahead of Market-Moving Tariff Announcements",
+    "summary": "ProPublica reported that financial disclosures show more than a dozen executive branch officials—including trade policy, State Department, and White House legal staff—sold equities shortly before President Donald Trump's tariff announcements triggered steep market drops.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "The White House",
+      "Department of State",
+      "Office of Government Ethics"
+    ],
+    "category": "conflict of interest",
+    "status": "documented fact",
+    "status_basis": "ProPublica reviewed official periodic transaction reports filed with the Office of Government Ethics documenting pre-tariff equity sales.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/us-officials-stock-sales-trump-tariffs"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-030",
+    "date": "2025-05-27",
+    "title": "President Pardons Former Virginia Sheriff Scott Jenkins Convicted of Bribery",
+    "summary": "The Guardian reported that President Donald Trump issued an unconditional pardon to former Culpeper County Sheriff Scott Jenkins, who had been convicted by a federal jury in 2024 of accepting more than $75,000 in bribes in exchange for deputy sheriff appointments.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      },
+      {
+        "name": "Scott Jenkins",
+        "role": "Former Sheriff, Culpeper County"
+      }
+    ],
+    "organizations": [
+      "The White House",
+      "Department of Justice"
+    ],
+    "category": "pardons / clemency",
+    "status": "documented fact",
+    "status_basis": "The Guardian reported that the White House announced an unconditional presidential pardon for Scott Jenkins — an official act of clemency — despite his 2024 federal jury conviction for fraud and bribery.",
+    "amount_usd": 75000,
+    "amount_basis": "Federal jury conviction cited by The Guardian found Scott Jenkins accepted more than $75,000 in bribes.",
+    "sources": [
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/us-news/2025/may/27/trump-pardons-former-virginia-sheriff-bribery"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-031",
+    "date": "2025-05-28",
+    "title": "President Pardons Reality Television Stars Todd and Julie Chrisley After $30 Million Bank Fraud Conviction",
+    "summary": "The Guardian reported that President Donald Trump pardoned Todd and Julie Chrisley, supporters who had been convicted in 2022 of conspiring to defraud community banks out of more than $30 million and evading taxes.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      },
+      {
+        "name": "Todd Chrisley",
+        "role": "Television Personality and Fraud Convict"
+      },
+      {
+        "name": "Julie Chrisley",
+        "role": "Television Personality and Fraud Convict"
+      }
+    ],
+    "organizations": [
+      "The White House",
+      "Department of Justice"
+    ],
+    "category": "pardons / clemency",
+    "status": "documented fact",
+    "status_basis": "The Guardian confirmed the White House announced presidential pardons for Todd and Julie Chrisley — official acts of clemency — following their 2022 federal bank fraud and tax evasion convictions.",
+    "amount_usd": 30000000,
+    "amount_basis": "The Guardian reported the couple was convicted in 2022 of defrauding community banks out of more than $30,000,000.",
+    "sources": [
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/us-news/2025/may/27/trump-pardon-julie-todd-chrisley"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-032",
+    "date": "2025-05-29",
+    "title": "Wave of Second-Term Pardons Clears Convicted White-Collar Fraudsters Aligned With President",
+    "summary": "Columbia Broadcasting System News reported that President Donald Trump issued a rapid series of pardons and commutations for convicted white-collar fraudsters during late May 2025, asserting without institutional review that his supporters had been unfairly targeted.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "The White House",
+      "Department of Justice Office of the Pardon Attorney"
+    ],
+    "category": "pardons / clemency",
+    "status": "documented fact",
+    "status_basis": "Columbia Broadcasting System News documented multiple signed presidential pardons and commutations granted to convicted white-collar offenders in May 2025.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Columbia Broadcasting System News",
+        "url": "https://www.cbsnews.com/news/trumps-pardons-fraudsters-white-collar-criminals/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-033",
+    "date": "2025-06-04",
+    "title": "At Least Ten January 6 Defendants Pardoned by President Trump Face New Criminal Charges",
+    "summary": "Citizens for Responsibility and Ethics in Washington documented that at least ten individuals pardoned by President Donald Trump for the January 6 Capitol attack have subsequently been rearrested, charged, or sentenced for other offenses.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "Citizens for Responsibility and Ethics in Washington",
+      "Department of Justice"
+    ],
+    "category": "pardons / clemency",
+    "status": "documented fact",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington compiled court and arrest records showing at least ten pardoned January 6 defendants faced new criminal proceedings.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/at-least-10-pardoned-insurrectionists-face-other-criminal-charges/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-034",
+    "date": "2025-06-13",
+    "title": "Leonard Leo Firm Continues Collecting Tens of Millions From Aligned Dark Money Network",
+    "summary": "Citizens for Responsibility and Ethics in Washington reported that tax filings show a for-profit firm tied to conservative judicial strategist Leonard Leo continued collecting tens of millions of dollars from aligned dark-money nonprofits, including America First Policy Institute ($51.06 million revenue in 2024 Form 990) and Heritage Foundation ($133.87 million).",
+    "persons": [
+      {
+        "name": "Leonard Leo",
+        "role": "Co-Chairman, Federalist Society"
+      }
+    ],
+    "organizations": [
+      "Marble Freedom Trust",
+      "The Concord Fund",
+      "America First Policy Institute",
+      "The Heritage Foundation"
+    ],
+    "category": "campaign finance",
+    "status": "documented fact",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington analyzed Internal Revenue Service Form 990 tax returns alongside ProPublica Nonprofit Explorer primary filings.",
+    "amount_usd": 51061493,
+    "amount_basis": "ProPublica Nonprofit Explorer 2024 Form 990 for aligned group America First Policy Institute reports $51,061,493 in annual revenue (Employer Identification Number 85-4202763).",
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/leonard-leos-firm-continues-to-rake-in-millions-from-his-own-dark-money-network/"
+      },
+      {
+        "name": "ProPublica Nonprofit Explorer Form 990 Record",
+        "url": "https://projects.propublica.org/nonprofits/organizations/854202763"
+      },
+      {
+        "name": "ProPublica Nonprofit Explorer Form 990 Record",
+        "url": "https://projects.propublica.org/nonprofits/organizations/237327730"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-035",
+    "date": "2025-06-17",
+    "title": "Federal Judge Rules Administration Termination of Medical Research Grants 'Void and Illegal'",
+    "summary": "ProPublica reported that United States District Judge William G. Young ruled the Trump administration's cancellation of hundreds of National Institutes of Health grants was 'arbitrary and capricious' and 'void and illegal,' ordering funding restored.",
+    "persons": [
+      {
+        "name": "William G. Young",
+        "role": "United States District Judge, District of Massachusetts"
+      },
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "National Institutes of Health",
+      "Department of Health and Human Services",
+      "American Public Health Association"
+    ],
+    "category": "retaliation / weaponization",
+    "status": "court ruling",
+    "status_basis": "ProPublica quoted Judge William G. Young's ruling deeming the grant termination directives 'arbitrary and capricious' with 'no force and effect.'",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/trump-nih-grant-terminations-illegal"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-036",
+    "date": "2025-06-30",
+    "title": "Kristi Noem Secretly Took $80,000 Cut of Political Donations and Omitted Income on Federal Forms",
+    "summary": "ProPublica reported that tax records show a political dark-money nonprofit routed $80,000 to a Delaware company owned by Kristi Noem while she was governor of South Dakota, and she omitted the income from federal Homeland Security nomination disclosures.",
+    "persons": [
+      {
+        "name": "Kristi Noem",
+        "role": "Secretary of Homeland Security"
+      }
+    ],
+    "organizations": [
+      "Department of Homeland Security",
+      "Office of Government Ethics"
+    ],
+    "category": "ethics violation",
+    "status": "allegation",
+    "status_basis": "ProPublica reviewed Internal Revenue Service tax filings and federal ethics disclosures, quoting experts calling the omission a likely ethics violation.",
+    "amount_usd": 80000,
+    "amount_basis": "Tax records obtained by ProPublica documented an $80,000 payment from the nonprofit to Kristi Noem's personal Delaware company.",
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/kristi-noem-political-donations-income-dark-money-dhs-ethics"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-037",
+    "date": "2025-07-02",
+    "title": "Paramount Reaches $16 Million Settlement With President Trump Over '60 Minutes' Lawsuit",
+    "summary": "Columbia Broadcasting System News reported that Paramount agreed to pay $16 million to settle President Donald Trump's lawsuit over a '60 Minutes' interview with Kamala Harris while the company sought federal regulatory approval for a pending corporate merger.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      },
+      {
+        "name": "Kamala Harris",
+        "role": "Former Vice President of the United States"
+      }
+    ],
+    "organizations": [
+      "Paramount",
+      "Columbia Broadcasting System News",
+      "Federal Communications Commission"
+    ],
+    "category": "retaliation / weaponization",
+    "status": "documented fact",
+    "status_basis": "Columbia Broadcasting System News confirmed Paramount's late-Tuesday public announcement resolving President Trump's lawsuit for $16,000,000 through mediation.",
+    "amount_usd": 16000000,
+    "amount_basis": "Paramount publicly announced a $16,000,000 mediated settlement resolving President Trump's lawsuit.",
+    "sources": [
+      {
+        "name": "Columbia Broadcasting System News",
+        "url": "https://www.cbsnews.com/news/paramount-trump-60-minutes-lawsuit-settlement/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-038",
+    "date": "2025-07-08",
+    "title": "Four Senators Purchased Artificial Intelligence Stocks While Senate Considered Deregulation",
+    "summary": "Citizens for Responsibility and Ethics in Washington reported that Senators Shelley Moore Capito, Jerry Moran, John Fetterman, and John Boozman disclosed family purchases of Google, Nvidia, Meta, or Amazon shares while the Senate weighed artificial intelligence deregulation.",
+    "persons": [
+      {
+        "name": "Shelley Moore Capito",
+        "role": "United States Senator, West Virginia"
+      },
+      {
+        "name": "Jerry Moran",
+        "role": "United States Senator, Kansas"
+      },
+      {
+        "name": "John Fetterman",
+        "role": "United States Senator, Pennsylvania"
+      },
+      {
+        "name": "John Boozman",
+        "role": "United States Senator, Arkansas"
+      }
+    ],
+    "organizations": [
+      "United States Senate",
+      "United States Senate Committee on Commerce, Science, and Transportation"
+    ],
+    "category": "conflict of interest",
+    "status": "documented fact",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington documented the stock purchases from mandatory Senate periodic transaction reports.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/four-senators-bought-ai-stock-while-senate-considered-deregulating-ai/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-039",
+    "date": "2025-07-10",
+    "title": "Nineteen White House Officials Hold Up to $2.35 Million in Proposed Crypto Reserve Assets",
+    "summary": "Citizens for Responsibility and Ethics in Washington reported after reviewing nearly 120 financial disclosures that nineteen White House officials owned between $875,000 and $2.35 million in digital assets President Donald Trump proposed for a federal crypto reserve.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "The White House",
+      "Office of Government Ethics"
+    ],
+    "category": "conflict of interest",
+    "status": "documented fact",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington analyzed nearly 120 executive branch financial disclosures filed with the Office of Government Ethics.",
+    "amount_usd": 2350000,
+    "amount_basis": "Watchdog review of financial disclosures found combined crypto reserve asset holdings between $875,000 and $2,350,000.",
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/white-house-officials-own-up-to-2-35-million-in-proposed-national-crypto-reserve-assets/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-040",
+    "date": "2025-07-15",
+    "title": "Internal Revenue Service Builds System to Transfer Confidential Taxpayer Data for Deportations",
+    "summary": "ProPublica obtained an Internal Revenue Service technical blueprint detailing an unprecedented automated system to share confidential taxpayer records on demand with Immigration and Customs Enforcement to accelerate mass deportations.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "Internal Revenue Service",
+      "Department of Homeland Security",
+      "Immigration and Customs Enforcement"
+    ],
+    "category": "retaliation / weaponization",
+    "status": "documented fact",
+    "status_basis": "ProPublica obtained and reviewed the Internal Revenue Service system blueprint establishing the taxpayer-to-immigration data pipeline.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/trump-irs-share-tax-records-ice-dhs-deportations"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-041",
+    "date": "2025-07-22",
+    "title": "Executive Order Directs Agencies to Slash Environmental Reviews for Commercial Rocket Launches",
+    "summary": "ProPublica reported that President Donald Trump circulated and subsequently signed an August 14, 2025 executive order directing Secretary of Transportation Sean Duffy to eliminate or expedite environmental reviews sought by Space Exploration Technologies Corporation",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      },
+      {
+        "name": "Sean Duffy",
+        "role": "Secretary of Transportation"
+      },
+      {
+        "name": "Elon Musk",
+        "role": "Chief Executive Officer, Space Exploration Technologies Corporation"
+      }
+    ],
+    "organizations": [
+      "The White House",
+      "Department of Transportation",
+      "Federal Aviation Administration",
+      "Space Exploration Technologies Corporation"
+    ],
+    "category": "misuse of office",
+    "status": "documented fact",
+    "status_basis": "ProPublica reviewed the draft directive and verified that President Trump signed the executive order titled 'Enabling Competition in the Commercial Space Industry' on August 14, 2025.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/trump-musk-spacex-rocket-launch-environmental-regulation-rollback"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-042",
+    "date": "2025-07-22",
+    "title": "Seventeen White House Aides Hold Up to $2.25 Million in Major Oil Company Equities",
+    "summary": "Citizens for Responsibility and Ethics in Washington reported that personal financial disclosures show seventeen White House staffers hold between $820,036 and $2.25 million in fossil fuel companies including Chevron, ExxonMobil, British Petroleum, and ConocoPhillips.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "The White House",
+      "Office of Government Ethics"
+    ],
+    "category": "conflict of interest",
+    "status": "documented fact",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington documented the stock ranges directly from White House officials' public financial disclosures.",
+    "amount_usd": 2250000,
+    "amount_basis": "Disclosures analyzed by Citizens for Responsibility and Ethics in Washington showed combined oil stock holdings up to $2,250,000.",
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/17-white-house-aides-hold-up-to-2-25-million-in-big-oil-stocks/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-043",
+    "date": "2025-07-23",
+    "title": "Budget Bill Delivers Detention Contract Windfall to Private Prison Donors Private Detention Corporation Geo Group and CoreCivic",
+    "summary": "Citizens for Responsibility and Ethics in Washington reported that President Donald Trump's budget legislation expanded funding for private immigration detention operators including Private Detention Corporation Geo Group and CoreCivic, both major campaign contributors, cross-referenced with $340.6 million in 2025 Homeland Security contracts.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "Department of Homeland Security",
+      "Immigration and Customs Enforcement",
+      "Private Detention Corporation Geo Group",
+      "CoreCivic, Incorporated",
+      "Behavioral Interventions Incorporated"
+    ],
+    "category": "contracting / procurement",
+    "status": "documented fact",
+    "status_basis": "Watchdog analysis and United States Spending award records document $228,516,114.69 to Private Detention Corporation Geo Group subsidiary Behavioral Interventions Incorporated and $112,137,175.37 to CoreCivic in September 2025.",
+    "amount_usd": 340653290.06,
+    "amount_basis": "Verified September 2025 Homeland Security contracts on United States Spending totaling $228,516,114.69 (70CDCR25FR0000127) and $112,137,175.37 (70CDCR25FR0000122).",
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/trumps-budget-bill-benefits-private-immigration-detention-companies-that-donated-to-trump/"
+      },
+      {
+        "name": "United States Spending Primary Award Record",
+        "url": "https://www.usaspending.gov/award/CONT_AWD_70CDCR25FR0000127_7012_70CDCR25D00000062_7012"
+      },
+      {
+        "name": "United States Spending Primary Award Record",
+        "url": "https://www.usaspending.gov/award/CONT_AWD_70CDCR25FR0000122_7012_70CDCR25D00000010_7012"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-044",
+    "date": "2025-07-28",
+    "title": "Securities and Exchange Commission Chair Attended Donald Trump Junior Launch Before Approving Firm Listing",
+    "summary": "Citizens for Responsibility and Ethics in Washington reported that Securities and Exchange Commission Chair Paul Atkins attended the launch party of a Donald Trump Junior venture five days after taking office, less than two months before the agency approved GrabAGun's public listing.",
+    "persons": [
+      {
+        "name": "Paul Atkins",
+        "role": "Chairman, Securities and Exchange Commission"
+      },
+      {
+        "name": "Donald Trump Junior",
+        "role": "Business Executive and Presidential Son"
+      }
+    ],
+    "organizations": [
+      "Securities and Exchange Commission",
+      "GrabAGun",
+      "Executive Branch"
+    ],
+    "category": "conflict of interest",
+    "status": "allegation",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington documented the April 26 party attendance and June 20 Securities and Exchange Commission registration approval while raising conflict concerns.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/sec-chair-attended-don-jr-s-party-before-sec-granted-don-jr-backed-gun-company-approval-to-go-public/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-045",
+    "date": "2025-07-30",
+    "title": "Qualcomm Contributed $1 Million to Pro-Trump Dark Money Nonprofit Securing American Greatness",
+    "summary": "Citizens for Responsibility and Ethics in Washington reported from corporate disclosures that Qualcomm donated $1 million between September 2024 and March 2025 to Securing American Greatness, a dark-money nonprofit led by White House Deputy Chief of Staff Taylor Budowich.",
+    "persons": [
+      {
+        "name": "Taylor Budowich",
+        "role": "White House Deputy Chief of Staff"
+      },
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "Qualcomm",
+      "Securing American Greatness",
+      "Make America Great Again Incorporated",
+      "The White House"
+    ],
+    "category": "campaign finance",
+    "status": "documented fact",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington cited Qualcomm's online corporate political spending disclosure revealing the $1,000,000 transfer.",
+    "amount_usd": 1000000,
+    "amount_basis": "Corporate disclosure cited by the watchdog documented a $1,000,000 contribution from Qualcomm to Securing American Greatness.",
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/qualcomm-gave-1-million-to-pro-trump-dark-money-group/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-046",
+    "date": "2025-08-06",
+    "title": "Former Federal Communications Commission Staffer Gavin Wax Potentially Violated Hatch Act Repeatedly",
+    "summary": "Citizens for Responsibility and Ethics in Washington reported that former Federal Communications Commission chief of staff Gavin Wax, floated as a potential commissioner nominee, appeared to violate the Hatch Act multiple times during his federal tenure.",
+    "persons": [
+      {
+        "name": "Gavin Wax",
+        "role": "Former Chief of Staff, Federal Communications Commission"
+      }
+    ],
+    "organizations": [
+      "Federal Communications Commission",
+      "Office of Special Counsel",
+      "Citizens for Responsibility and Ethics in Washington"
+    ],
+    "category": "ethics violation",
+    "status": "allegation",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington documented partisan political activities conducted by Gavin Wax during his agency employment.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/former-fcc-staffer-named-as-potential-commissioner-nominee-may-have-violated-hatch-act/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-047",
+    "date": "2025-08-27",
+    "title": "Political Committees Spent $931,129 at Trump Properties Since Second Inauguration",
+    "summary": "Citizens for Responsibility and Ethics in Washington reported from Federal Election Commission filings that Republican political committees spent $931,129 at Donald Trump's private resorts, hotels, and golf clubs between January 20 and August 2025.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "The Trump Organization",
+      "Republican National Committee",
+      "Make America Great Again Incorporated",
+      "Federal Election Commission"
+    ],
+    "category": "campaign finance",
+    "status": "documented fact",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington totaled disbursement line items in Federal Election Commission reports alongside primary filings for the Republican National Committee ($355.7 million receipts in 2026 cycle).",
+    "amount_usd": 931129,
+    "amount_basis": "Watchdog audit of Federal Election Commission committee disbursements tallied $931,129 spent at Trump properties since inauguration.",
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-reports/political-spending-tops-900k-at-trump-properties-since-inauguration/"
+      },
+      {
+        "name": "Federal Election Commission Primary Filing",
+        "url": "https://www.fec.gov/data/committee/C00003418/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-048",
+    "date": "2025-09-04",
+    "title": "Federal Court Strikes Down Government Cancellation of $2.2 Billion in Harvard Research Funding",
+    "summary": "The Harvard Gazette reported that a United States District Court in Boston struck down the Trump administration's cancellation of $2.2 billion in federal research grants to Harvard University, ruling the coercive funding cuts unconstitutional.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "Harvard University",
+      "The White House",
+      "Department of Education"
+    ],
+    "category": "retaliation / weaponization",
+    "status": "court ruling",
+    "status_basis": "The Harvard Gazette reported the federal court decision declaring the government acted unlawfully and violated constitutional protections in cutting the grants.",
+    "amount_usd": 2200000000,
+    "amount_basis": "The federal court order struck down the cancellation of $2,200,000,000 in federal research grants to Harvard University.",
+    "sources": [
+      {
+        "name": "The Harvard Gazette",
+        "url": "https://news.harvard.edu/gazette/story/2025/09/court-victory-for-harvard-in-research-funding-fight/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-049",
+    "date": "2025-09-19",
+    "title": "Office of Management and Budget Continues Concealing Binding Spend Plans Despite Court Order",
+    "summary": "Citizens for Responsibility and Ethics in Washington reported that despite a federal court ruling ordering Director Russell Vought to restore public apportionment databases, the Office of Management and Budget continued concealing binding spending conditions inside undisclosed footnotes.",
+    "persons": [
+      {
+        "name": "Russell Vought",
+        "role": "Director, Office of Management and Budget"
+      }
+    ],
+    "organizations": [
+      "Office of Management and Budget",
+      "Citizens for Responsibility and Ethics in Washington"
+    ],
+    "category": "other",
+    "status": "court ruling",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington quoted the federal court judgment holding Congress lawfully required public apportionment disclosure and filed a motion to enforce compliance.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/ombs-latest-effort-to-conceal-spending-data/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-050",
+    "date": "2025-09-22",
+    "title": "Supreme Court Permits Firing of Federal Trade Commission Member While Reviewing Agency Independence",
+    "summary": "Supreme Court of the United States Blog reported that the United States Supreme Court temporarily cleared the way for President Donald Trump to remove Federal Trade Commission Commissioner Rebecca Slaughter and agreed to decide presidential power to fire independent regulators.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      },
+      {
+        "name": "Rebecca Slaughter",
+        "role": "Commissioner, Federal Trade Commission"
+      }
+    ],
+    "organizations": [
+      "Supreme Court of the United States",
+      "Federal Trade Commission",
+      "The White House"
+    ],
+    "category": "other",
+    "status": "court ruling",
+    "status_basis": "Supreme Court of the United States Blog reported the Supreme Court's emergency order permitting removal pending plenary review of independent agency protections.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Supreme Court of the United States Blog",
+        "url": "https://www.scotusblog.com/2025/09/supreme-court-allows-trump-to-fire-ftc-commissioner/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-051",
+    "date": "2025-09-23",
+    "title": "House Judiciary Democrats Demand Recordings of Border Czar Tom Homan Receiving $50,000 Cash",
+    "summary": "House Judiciary Committee Democrats led by Representative Jamie Raskin wrote to Attorney General Pam Bondi and Bureau Director Kash Patel demanding release of recordings allegedly capturing border czar Tom Homan accepting $50,000 in cash during a 2024 sting operation.",
+    "persons": [
+      {
+        "name": "Tom Homan",
+        "role": "White House Border Czar"
+      },
+      {
+        "name": "Jamie Raskin",
+        "role": "United States Representative, Maryland"
+      },
+      {
+        "name": "Pam Bondi",
+        "role": "Attorney General of the United States"
+      },
+      {
+        "name": "Kash Patel",
+        "role": "Director, Federal Bureau of Investigation"
+      }
+    ],
+    "organizations": [
+      "United States House Judiciary Committee",
+      "Department of Justice",
+      "Federal Bureau of Investigation"
+    ],
+    "category": "ethics violation",
+    "status": "allegation",
+    "status_basis": "Official congressional letter published by House Judiciary Committee Democrats cited reported federal investigative recordings of an alleged $50,000 cash payment.",
+    "amount_usd": 50000,
+    "amount_basis": "Congressional demand cited reported recordings of an alleged $50,000 cash payment to Tom Homan.",
+    "sources": [
+      {
+        "name": "United States House Judiciary Committee Democrats",
+        "url": "https://democrats-judiciary.house.gov/media-center/press-releases/judiciary-democrats-demand-doj-fbi-release-recordings-of-tom-homan-receiving-50000-cash-bribe"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-052",
+    "date": "2025-09-25",
+    "title": "Federal Judge Finds Firing of Inspectors General Was 'Obvious' Lawbreaking Though Declining Reinstatement",
+    "summary": "Government Executive reported that a federal judge determined President Donald Trump committed 'obvious' lawbreaking in removing independent inspectors general without statutory notice, while declining to order reinstatement on irreparable-harm grounds.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "Council of the Inspectors General on Integrity and Efficiency",
+      "The White House"
+    ],
+    "category": "misuse of office",
+    "status": "court ruling",
+    "status_basis": "Government Executive quoted the federal court ruling stating the president's mass removal of inspectors general constituted 'obvious' statutory violations.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Government Executive",
+        "url": "https://www.govexec.com/oversight/2025/09/fired-watchdogs-cant-be-reinstated-despite-trumps-obvious-law-breaking-court-decides/408387/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-053",
+    "date": "2025-10-21",
+    "title": "Campaign Legal Center Seeks Homeland Security Inspector General Probe of Border Czar Tom Homan",
+    "summary": "ProPublica reported that Campaign Legal Center petitioned the Department of Homeland Security inspector general to investigate potential conflicts of interest and ethics violations by border czar Tom Homan and adviser Mark Hall involving detention contracting.",
+    "persons": [
+      {
+        "name": "Tom Homan",
+        "role": "White House Border Czar"
+      },
+      {
+        "name": "Mark Hall",
+        "role": "Senior Adviser to Border Czar"
+      }
+    ],
+    "organizations": [
+      "Department of Homeland Security",
+      "Campaign Legal Center",
+      "The White House"
+    ],
+    "category": "contracting / procurement",
+    "status": "ongoing investigation",
+    "status_basis": "ProPublica reported Campaign Legal Center's formal complaint filed with the Department of Homeland Security Office of Inspector General following investigative reporting.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/border-czar-tom-homan-mark-hall-conflicts-interest-ethics-investigation"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-054",
+    "date": "2025-10-21",
+    "title": "President Removes Additional Inspector General Bringing Watchdog Dismissals Near Twenty",
+    "summary": "Government Executive reported that the White House fired another federal inspector general without providing the thirty-day rationale to Congress required by statute, bringing watchdog removals to nearly twenty in 2025.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "The White House",
+      "Council of the Inspectors General on Integrity and Efficiency"
+    ],
+    "category": "misuse of office",
+    "status": "documented fact",
+    "status_basis": "Government Executive documented the October 2025 termination notice lacking the statutorily mandated written justification to Congress.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Government Executive",
+        "url": "https://www.govexec.com/oversight/2025/10/trump-fires-another-inspector-general-raising-fears-about-oversight-independence/408950/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-055",
+    "date": "2025-10-29",
+    "title": "Jared Kushner Manages Arab Sovereign-Backed Investment Firm While Conducting Diplomatic Talks",
+    "summary": "The Guardian reported that Jared Kushner advised the administration on Middle East diplomacy while managing Affinity Partners, an investment fund backed by Saudi Arabia, the United Arab Emirates, and Qatar.",
+    "persons": [
+      {
+        "name": "Jared Kushner",
+        "role": "Former Senior Advisor and Managing Partner, Affinity Partners"
+      },
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "Affinity Partners",
+      "The White House",
+      "Department of State"
+    ],
+    "category": "emoluments / foreign payments",
+    "status": "allegation",
+    "status_basis": "The Guardian documented Arab sovereign wealth investments in Affinity Partners alongside Jared Kushner's ongoing diplomatic involvement.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/commentisfree/2025/oct/29/jared-kushner-financial-ties-trump"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-056",
+    "date": "2025-11-12",
+    "title": "ProPublica Analysis Documents Second-Term Clemency Pipeline Favoring Allies and Donors",
+    "summary": "ProPublica reported that President Donald Trump's second-term clemency grants disproportionately benefited political allies, campaign donors, and financial felons with access to the White House while applicants following standard Department of Justice procedures remained stalled.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      },
+      {
+        "name": "Ed Martin",
+        "role": "Pardon Attorney, Department of Justice"
+      }
+    ],
+    "organizations": [
+      "The White House",
+      "Department of Justice Office of the Pardon Attorney"
+    ],
+    "category": "pardons / clemency",
+    "status": "documented fact",
+    "status_basis": "ProPublica reviewed second-term clemency warrants and Department of Justice Pardon Attorney records demonstrating bypassing of regular review channels.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/trump-pardons-clemency-george-santos-ed-martin"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-057",
+    "date": "2025-11-14",
+    "title": "Federal Bureau of Investigation Director Kash Patel Waived Polygraph Screening for Top Appointees",
+    "summary": "ProPublica reported that Federal Bureau of Investigation Director Kash Patel granted unprecedented polygraph background-check waivers to Deputy Director Dan Bongino and two other senior hires before granting access to highly classified intelligence.",
+    "persons": [
+      {
+        "name": "Kash Patel",
+        "role": "Director, Federal Bureau of Investigation"
+      },
+      {
+        "name": "Dan Bongino",
+        "role": "Deputy Director, Federal Bureau of Investigation"
+      }
+    ],
+    "organizations": [
+      "Federal Bureau of Investigation",
+      "Department of Justice"
+    ],
+    "category": "law enforcement interference",
+    "status": "documented fact",
+    "status_basis": "ProPublica confirmed the polygraph screening waivers through a former senior bureau official and multiple current government officials.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/fbi-kash-patel-dan-bongino-waived-polygraph"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-058",
+    "date": "2025-11-14",
+    "title": "Firm Linked to Kristi Noem Secretly Received Money From $220 Million No-Bid Homeland Security Ads",
+    "summary": "ProPublica reported that the Department of Homeland Security invoked a border emergency to bypass competitive bidding on a $220 million ad campaign, secretly routing work to a Republican firm tied to Secretary Kristi Noem and her aides, cross-referenced with $142.8 million in Safe America Media awards.",
+    "persons": [
+      {
+        "name": "Kristi Noem",
+        "role": "Secretary of Homeland Security"
+      }
+    ],
+    "organizations": [
+      "Department of Homeland Security",
+      "Safe America Media Limited Liability Company",
+      "The Strategy Group"
+    ],
+    "category": "contracting / procurement",
+    "status": "documented fact",
+    "status_basis": "ProPublica obtained contracting records and interviews, corroborated by United States Spending records showing $142,825,854.32 in Homeland Security awards to Safe America Media Limited Liability Company.",
+    "amount_usd": 142825854.32,
+    "amount_basis": "Verified United States Spending Homeland Security contracts awarded to Safe America Media Limited Liability Company ($65,000,000.00, $62,825,854.32, and $15,000,000.00) tied to the $220 million ad campaign.",
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/kristi-noem-dhs-ad-campaign-strategy-group"
+      },
+      {
+        "name": "United States Spending Primary Award Record",
+        "url": "https://www.usaspending.gov/award/CONT_AWD_70RDA225FR0000034_7001_70RDA225D00000004_7001"
+      },
+      {
+        "name": "United States Spending Primary Award Record",
+        "url": "https://www.usaspending.gov/award/CONT_AWD_70RDA225FR0000009_7001_70RDA225D00000004_7001"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-059",
+    "date": "2025-11-15",
+    "title": "Second-Term Clemency Orders Erase Corruption Prosecutions Brought Under First Trump Administration",
+    "summary": "ProPublica reported that President Donald Trump used second-term clemency powers to nullify corruption and fraud convictions originally prosecuted by his own first-term Department of Justice appointees.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "The White House",
+      "Department of Justice"
+    ],
+    "category": "pardons / clemency",
+    "status": "documented fact",
+    "status_basis": "ProPublica compared federal docket records from 2017 to 2021 with 2025 clemency orders reversing prosecutions initiated during President Trump's first term.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/trump-pardons-erased-prosecutions-second-term"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-060",
+    "date": "2025-11-18",
+    "title": "White House Intervened in Federal Investigation of Accused Sex Trafficker Andrew Tate",
+    "summary": "ProPublica reported that records and interviews show White House official Paul Ingrassia reprimanded federal agents for seizing electronic devices from Andrew Tate and his brother during a federal probe and instructed authorities to return them.",
+    "persons": [
+      {
+        "name": "Paul Ingrassia",
+        "role": "White House Official"
+      },
+      {
+        "name": "Andrew Tate",
+        "role": "Accused Sex Trafficker and Influencer"
+      }
+    ],
+    "organizations": [
+      "The White House",
+      "Department of Homeland Security"
+    ],
+    "category": "law enforcement interference",
+    "status": "documented fact",
+    "status_basis": "ProPublica cited federal records and official interviews showing White House intervention demanding the return of seized devices.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/andrew-tate-investigation-dhs-paul-ingrassia"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-061",
+    "date": "2025-11-30",
+    "title": "Trump Family Launches Global Real Estate and Branding Blitz From Vietnam to the Balkans",
+    "summary": "The Guardian reported that since winning re-election, Donald Trump's family business initiated lucrative international real estate and licensing projects across Asia, the Middle East, and the Balkans involving foreign state-aligned partners.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      },
+      {
+        "name": "Eric Trump",
+        "role": "Executive Vice President, The Trump Organization"
+      },
+      {
+        "name": "Donald Trump Junior",
+        "role": "Executive Vice President, The Trump Organization"
+      }
+    ],
+    "organizations": [
+      "The Trump Organization",
+      "The White House"
+    ],
+    "category": "emoluments / foreign payments",
+    "status": "documented fact",
+    "status_basis": "The Guardian documented announced overseas hotel, golf, and tower deals pursued by The Trump Organization during 2025.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/us-news/ng-interactive/2025/nov/30/all-the-presidents-millions-how-the-trumps-are-turning-the-presidency-into-riches"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-062",
+    "date": "2025-12-03",
+    "title": "President Announces Pardon of Representative Henry Cuellar Ahead of Federal Bribery Trial",
+    "summary": "Columbia Broadcasting System News reported that President Donald Trump announced a pardon for Representative Henry Cuellar and his wife, clearing the Texas congressman of more than a dozen federal charges tied to bribery allegations.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      },
+      {
+        "name": "Henry Cuellar",
+        "role": "United States Representative, Texas"
+      }
+    ],
+    "organizations": [
+      "The White House",
+      "Department of Justice",
+      "United States House of Representatives"
+    ],
+    "category": "pardons / clemency",
+    "status": "documented fact",
+    "status_basis": "Columbia Broadcasting System News reported President Trump's formal announcement of a presidential pardon for Representative Henry Cuellar — an official act of clemency covering pending federal bribery counts.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Columbia Broadcasting System News",
+        "url": "https://www.cbsnews.com/news/henry-cuellar-pardon-trump/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-063",
+    "date": "2025-12-04",
+    "title": "President Pardons Entertainment Executive Tim Leiweke Indicted by Trump Justice Department",
+    "summary": "The Guardian reported that President Donald Trump quietly pardoned Oak View Group co-founder Tim Leiweke months after the administration's own Department of Justice indicted him for allegedly conspiring to rig bidding for a public university arena.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      },
+      {
+        "name": "Tim Leiweke",
+        "role": "Co-Founder, Oak View Group"
+      }
+    ],
+    "organizations": [
+      "The White House",
+      "Department of Justice",
+      "Oak View Group"
+    ],
+    "category": "pardons / clemency",
+    "status": "documented fact",
+    "status_basis": "The Guardian confirmed that President Trump signed a presidential pardon — an official act of clemency — terminating federal bid-rigging charges brought against Tim Leiweke in July 2025.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/us-news/2025/dec/03/trump-pardons-tim-leiweke"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-064",
+    "date": "2025-12-08",
+    "title": "Records Show President Trump Declared Multiple Primary Residences Matching His Own Fraud Claims",
+    "summary": "ProPublica reported that historical mortgage records show Donald Trump claimed multiple simultaneous primary residences on loans in a manner matching the mortgage-fraud rationale his administration invoked to target Federal Reserve Governor Lisa Cook.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      },
+      {
+        "name": "Lisa Cook",
+        "role": "Member, Board of Governors of the Federal Reserve System"
+      }
+    ],
+    "organizations": [
+      "The White House",
+      "Board of Governors of the Federal Reserve System",
+      "The Trump Organization"
+    ],
+    "category": "other",
+    "status": "documented fact",
+    "status_basis": "ProPublica reviewed recorded property mortgage instruments bearing Donald Trump's primary-residence declarations.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/trump-mortgage-fraud-florida-principal-residences"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-065",
+    "date": "2025-12-17",
+    "title": "Attorney General Pam Bondi Dismissed Mid-Trial Vaccine Fraud Charges Against Utah Surgeon",
+    "summary": "ProPublica reported that Attorney General Pam Bondi dismissed federal conspiracy and fraud charges mid-trial against Utah plastic surgeon Kirk Moore, who stood accused of destroying government vaccines and falsifying vaccination cards.",
+    "persons": [
+      {
+        "name": "Pam Bondi",
+        "role": "Attorney General of the United States"
+      },
+      {
+        "name": "Kirk Moore",
+        "role": "Plastic Surgeon and Former Defendant"
+      }
+    ],
+    "organizations": [
+      "Department of Justice"
+    ],
+    "category": "law enforcement interference",
+    "status": "official finding",
+    "status_basis": "ProPublica verified the mid-trial dismissal order filed by the Department of Justice five days into Doctor Kirk Moore's jury trial.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/pam-bondi-fake-covid-vaccine-cards-kirk-moore"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2025-066",
+    "date": "2025-12-19",
+    "title": "Political Shake-Ups Turn Office of Government Ethics Leadership Into Four-Director Revolving Door",
+    "summary": "Citizens for Responsibility and Ethics in Washington reported that President Donald Trump's appointment of Eric Ueland as acting director made him the fourth person to lead the Office of Government Ethics in 2025 amid politically motivated removals.",
+    "persons": [
+      {
+        "name": "Eric Ueland",
+        "role": "Acting Director, Office of Government Ethics"
+      },
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "Office of Government Ethics",
+      "Office of Management and Budget",
+      "The White House"
+    ],
+    "category": "ethics violation",
+    "status": "documented fact",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington documented four leadership turnovers at the Office of Government Ethics during calendar year 2025.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/trumps-unprecedented-meddling-has-turned-oge-into-a-revolving-door/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-067",
+    "date": "2026-01-07",
+    "title": "Vietnamese Local Government Disbursed $2 Million to Relocate Residents for Trump Development",
+    "summary": "Citizens for Responsibility and Ethics in Washington reported from a Chau Ninh Commune government document that local Vietnamese authorities disbursed approximately $2 million to relocate 145 households clearing land for a Trump-branded development.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "The Trump Organization",
+      "Chau Ninh Commune"
+    ],
+    "category": "emoluments / foreign payments",
+    "status": "documented fact",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington cited an official disbursement report from the Vietnamese commune government showing $2,000,000 in relocation payments.",
+    "amount_usd": 2000000,
+    "amount_basis": "Official local government report cited by the watchdog recorded approximately $2,000,000 paid to relocate 145 households.",
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-reports/vietnam-government-paid-2m-to-relocate-residents-for-trump-development/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-068",
+    "date": "2026-01-15",
+    "title": "Companies Adding Donald Trump Junior to Corporate Boards Received Federal Administration Boosts",
+    "summary": "Citizens for Responsibility and Ethics in Washington reported that Donald Trump Junior and Eric Trump joined ten corporate boards after the 2024 election, and companies including Unusual Machines, Credova, and BlinkRx subsequently saw favorable federal actions or policies.",
+    "persons": [
+      {
+        "name": "Donald Trump Junior",
+        "role": "Corporate Board Member and Presidential Son"
+      },
+      {
+        "name": "Eric Trump",
+        "role": "Corporate Board Member and Executive Vice President, The Trump Organization"
+      }
+    ],
+    "organizations": [
+      "Unusual Machines",
+      "Credova",
+      "BlinkRx",
+      "The Trump Organization"
+    ],
+    "category": "conflict of interest",
+    "status": "allegation",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington documented the board appointments, stock grants such as 200,000 Unusual Machines shares, and subsequent executive branch policy benefits.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-reports/companies-see-boost-from-trump-admin-after-adding-don-jr-to-their-board/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-069",
+    "date": "2026-01-22",
+    "title": "Fugitive Billionaire Roger Ver Avoided Prison After Hiring Former Trump Personal Attorneys",
+    "summary": "ProPublica reported that cryptocurrency investor Roger Ver, indicted on federal tax evasion charges, avoided prison time after retaining President Donald Trump's former personal defense attorneys who hold direct access to senior Justice Department appointees.",
+    "persons": [
+      {
+        "name": "Roger Ver",
+        "role": "Cryptocurrency Investor"
+      },
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "Department of Justice",
+      "The White House"
+    ],
+    "category": "law enforcement interference",
+    "status": "documented fact",
+    "status_basis": "ProPublica reviewed federal court filings and representation records documenting Roger Ver's settlement avoiding incarceration after hiring Trump-connected counsel.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/bitcoin-jesus-roger-ver-tax-evasion-friends-of-trump"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-070",
+    "date": "2026-01-29",
+    "title": "Federal Bureau of Investigation Executes Warrant Seizing 2020 Fulton County Election Records",
+    "summary": "ProPublica reported that Federal Bureau of Investigation agents executed a search warrant seizing 2020 ballots, tabulator tapes, and voter rolls in Fulton County, Georgia, shortly after President Trump renewed vows to prosecute officials over his 2020 loss.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      },
+      {
+        "name": "Kash Patel",
+        "role": "Director, Federal Bureau of Investigation"
+      }
+    ],
+    "organizations": [
+      "Federal Bureau of Investigation",
+      "Department of Justice",
+      "Fulton County Board of Elections"
+    ],
+    "category": "retaliation / weaponization",
+    "status": "documented fact",
+    "status_basis": "ProPublica confirmed execution of the federal search warrant seizing 2020 election materials in Fulton County on January 28, 2026.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/fbi-fulton-county-voting-records-search-warrant"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-071",
+    "date": "2026-02-04",
+    "title": "Twenty-Three White House Ballroom Contributors Omitted Donations From Lobbying Reports",
+    "summary": "Citizens for Responsibility and Ethics in Washington found that at least twenty-three corporate contributors financing President Donald Trump's White House ballroom project failed to disclose those payments on mandatory federal lobbying disclosure filings.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "The White House",
+      "Citizens for Responsibility and Ethics in Washington"
+    ],
+    "category": "campaign finance",
+    "status": "allegation",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington cross-checked reported ballroom donors against public Senate and House lobbying disclosure filings.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/white-house-ballroom-donations-should-be-disclosed-on-lobbying-disclosure-reports/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-072",
+    "date": "2026-02-05",
+    "title": "Foreign Entities Paid Millions to Trump-Linked Lobbying Firm Ballard Partners Reaching $88.1 Million",
+    "summary": "Sludge reported that Ballard Partners, led by top Trump fundraiser Brian Ballard and former employer of Attorney General Pam Bondi and Chief of Staff Susie Wiles, set a record $88.1 million in 2025 lobbying revenue fueled by foreign-linked clients.",
+    "persons": [
+      {
+        "name": "Brian Ballard",
+        "role": "Founder, Ballard Partners"
+      },
+      {
+        "name": "Pam Bondi",
+        "role": "Attorney General of the United States"
+      },
+      {
+        "name": "Susie Wiles",
+        "role": "White House Chief of Staff"
+      }
+    ],
+    "organizations": [
+      "Ballard Partners",
+      "Department of Justice",
+      "The White House"
+    ],
+    "category": "emoluments / foreign payments",
+    "status": "documented fact",
+    "status_basis": "Sludge analyzed 2025 federal lobbying disclosure filings showing Ballard Partners topped $88,100,000 in revenue with clients tied to Albania, South Korea, China, and Mozambique.",
+    "amount_usd": 88100000,
+    "amount_basis": "Federal lobbying disclosure reports documented by Sludge showed Ballard Partners reached $88,100,000 in 2025 lobbying revenue.",
+    "sources": [
+      {
+        "name": "Sludge",
+        "url": "https://readsludge.com/2026/02/05/foreign-interests-are-paying-millions-to-a-trump-linked-lobbying-firm/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-073",
+    "date": "2026-02-18",
+    "title": "Pardoned Former Honduran President Juan Orlando Hernandez Receives Special Immigration Release",
+    "summary": "ProPublica reported that after President Donald Trump pardoned former Honduran President Juan Orlando Hernandez for drug trafficking offenses, Immigration and Customs Enforcement dropped its detainer and Hernandez was moved to a luxury New York City hotel.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      },
+      {
+        "name": "Juan Orlando Hernandez",
+        "role": "Former President of Honduras"
+      }
+    ],
+    "organizations": [
+      "The White House",
+      "Department of Homeland Security",
+      "Immigration and Customs Enforcement"
+    ],
+    "category": "pardons / clemency",
+    "status": "documented fact",
+    "status_basis": "ProPublica documented through immigration records and reporting that federal authorities lifted a detainer on Juan Orlando Hernandez immediately following his presidential pardon.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/trump-ice-pardon-juan-orlando-hernandez-honduras-prison-special-treatment"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-074",
+    "date": "2026-03-02",
+    "title": "Department of Justice Drops Appeals of Four Court Rulings Striking Down Law Firm Sanctions",
+    "summary": "The American Civil Liberties Union reported that the Department of Justice formally abandoned appeals of four separate federal court rulings that invalidated President Trump's retaliatory executive orders sanctioning Perkins Coie, Jenner and Block, WilmerHale, and Susman Godfrey.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      },
+      {
+        "name": "Pam Bondi",
+        "role": "Attorney General of the United States"
+      }
+    ],
+    "organizations": [
+      "Department of Justice",
+      "American Civil Liberties Union",
+      "Perkins Coie",
+      "Jenner and Block",
+      "WilmerHale",
+      "Susman Godfrey"
+    ],
+    "category": "retaliation / weaponization",
+    "status": "court ruling",
+    "status_basis": "The American Civil Liberties Union documented the Justice Department's formal withdrawal of appeals from four adverse federal district court judgments.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "American Civil Liberties Union",
+        "url": "https://www.aclu.org/press-releases/aclu-comment-on-the-trump-administration-dropping-its-defense-of-law-firm-sanctions"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-075",
+    "date": "2026-03-02",
+    "title": "Office of Congressional Conduct Refers Representative Nancy Mace Over Washington Lodging Reimbursements",
+    "summary": "The House Committee on Ethics released a December 2025 Office of Congressional Conduct referral and announced a Committee Rule 18(a) review into allegations that Representative Nancy Mace submitted improper congressional lodging expense reimbursements.",
+    "persons": [
+      {
+        "name": "Nancy Mace",
+        "role": "United States Representative, South Carolina"
+      }
+    ],
+    "organizations": [
+      "United States House Committee on Ethics",
+      "United States House Office of Congressional Conduct"
+    ],
+    "category": "ethics violation",
+    "status": "ongoing investigation",
+    "status_basis": "Official March 2, 2026 House Committee on Ethics statement and Office of Congressional Conduct referral confirmed formal further review under Rule 18(a).",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "United States House Office of Congressional Conduct",
+        "url": "https://conduct.house.gov/reports/investigations/occ-referral-regarding-rep-nancy-mace"
+      },
+      {
+        "name": "United States House Committee on Ethics",
+        "url": "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-nancy-mace-2/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-076",
+    "date": "2026-03-04",
+    "title": "Kristi Noem Misled Senate Judiciary Committee Regarding Corey Lewandowski Role in Contracting",
+    "summary": "ProPublica reported that Homeland Security Secretary Kristi Noem testified to the Senate Judiciary Committee that unpaid top aide Corey Lewandowski had no role in approving contracts, contradicting internal agency records and four current and former officials.",
+    "persons": [
+      {
+        "name": "Kristi Noem",
+        "role": "Secretary of Homeland Security"
+      },
+      {
+        "name": "Corey Lewandowski",
+        "role": "Unpaid Senior Advisor, Department of Homeland Security"
+      },
+      {
+        "name": "Richard Blumenthal",
+        "role": "United States Senator, Connecticut"
+      }
+    ],
+    "organizations": [
+      "Department of Homeland Security",
+      "United States Senate Committee on the Judiciary"
+    ],
+    "category": "contracting / procurement",
+    "status": "allegation",
+    "status_basis": "ProPublica reviewed internal Department of Homeland Security records and interviewed four current and former staffers contradicting Secretary Noem's sworn testimony.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/kristi-noem-dhs-misled-senate-judiciary-corey-lewandowski-contracts"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-077",
+    "date": "2026-03-10",
+    "title": "Twenty Cabinet Members Directed At Least $30 Million Benefiting President Trump and Properties",
+    "summary": "Citizens for Responsibility and Ethics in Washington found that twenty of twenty-three White House cabinet members directed at least $30 million since 2023 through political donations, property visits, stock holdings, and White House-linked funds.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "The White House",
+      "The Trump Organization",
+      "Citizens for Responsibility and Ethics in Washington"
+    ],
+    "category": "misuse of office",
+    "status": "documented fact",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington compiled federal disclosure forms, Federal Election Commission filings, and public expenditure records totaling $30,000,000.",
+    "amount_usd": 30000000,
+    "amount_basis": "Citizens for Responsibility and Ethics in Washington documented at least $30,000,000 directed by twenty cabinet officials across contributions, visits, and holdings.",
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/20-white-house-cabinet-members-have-directed-at-least-30-million-to-benefit-trump/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-078",
+    "date": "2026-03-12",
+    "title": "Emirati Business Partner Hussain Sajwani Plans Massive Ohio Data Center After Mar-a-Lago Pledge",
+    "summary": "Citizens for Responsibility and Ethics in Washington reported that Emirati billionaire Hussain Sajwani, chairman of Trump business partner Dubai Luxury Real Estate Developer, announced a $20 billion United States data-center expansion alongside President Trump, raising utility-cost and emoluments concerns.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      },
+      {
+        "name": "Hussain Sajwani",
+        "role": "Chairman, Dubai Luxury Real Estate Developer"
+      }
+    ],
+    "organizations": [
+      "Dubai Luxury Real Estate Developer",
+      "The Trump Organization",
+      "The White House"
+    ],
+    "category": "emoluments / foreign payments",
+    "status": "documented fact",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington cited the joint Mar-a-Lago announcement and Ohio project filings involving Trump business partner Hussain Sajwani.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/data-centers-are-spiking-ohio-utility-prices-one-developer-is-trumps-business-partner/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-079",
+    "date": "2026-03-12",
+    "title": "House Ethics Committee Forms Investigative Subcommittee on Referral of Representative Tony Gonzales",
+    "summary": "The United States House Committee on Ethics announced that it named four lawmakers to an Investigative Subcommittee examining a March 4, 2026 Office of Congressional Conduct referral concerning Representative Tony Gonzales.",
+    "persons": [
+      {
+        "name": "Tony Gonzales",
+        "role": "United States Representative, Texas"
+      },
+      {
+        "name": "Michael Guest",
+        "role": "Chairman, House Ethics Investigative Subcommittee"
+      },
+      {
+        "name": "Deborah Ross",
+        "role": "Ranking Member, House Ethics Investigative Subcommittee"
+      }
+    ],
+    "organizations": [
+      "United States House Committee on Ethics",
+      "United States House Office of Congressional Conduct"
+    ],
+    "category": "ethics violation",
+    "status": "ongoing investigation",
+    "status_basis": "Official March 12, 2026 House Committee on Ethics release confirmed establishment and membership of the Investigative Subcommittee.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "United States House Committee on Ethics",
+        "url": "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-tony-gonzales-2/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-080",
+    "date": "2026-03-13",
+    "title": "India's Reliance Industries Paid Trump $10 Million Before Office and Won Texas Refinery Backing",
+    "summary": "Citizens for Responsibility and Ethics in Washington reported that Indian conglomerate Reliance Industries paid Donald Trump $10 million before he returned to office and later received presidential promotion for its planned Texas oil refinery project.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "Reliance Industries",
+      "The Trump Organization",
+      "The White House"
+    ],
+    "category": "emoluments / foreign payments",
+    "status": "documented fact",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington documented the $10,000,000 payment on disclosure records alongside President Trump's March 2026 promotion of Reliance Industries.",
+    "amount_usd": 10000000,
+    "amount_basis": "Financial records cited by Citizens for Responsibility and Ethics in Washington reported a $10,000,000 payment from Reliance Industries.",
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/indias-reliance-industries-paid-trump-10-million-before-he-took-office-it-keeps-getting-wins-from-trump/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-081",
+    "date": "2026-03-17",
+    "title": "Federal Judge Orders Administration to Restore Voice of America and Reinstate Sidelined Journalists",
+    "summary": "Columbia Broadcasting System News reported that United States District Judge Royce C. Lamberth ordered the Trump administration to restore Voice of America to full broadcasting operations and bring back hundreds of journalists after ruling Kari Lake lacked Senate confirmation and statutory authority.",
+    "persons": [
+      {
+        "name": "Royce C. Lamberth",
+        "role": "United States District Judge, District of Columbia"
+      },
+      {
+        "name": "Kari Lake",
+        "role": "Trump Choice to Lead United States Agency for Global Media"
+      },
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "United States Agency for Global Media",
+      "Voice of America",
+      "The White House"
+    ],
+    "category": "retaliation / weaponization",
+    "status": "court ruling",
+    "status_basis": "Columbia Broadcasting System News reported Judge Royce C. Lamberth's March 17, 2026 order reversing Kari Lake's shutdown actions and mandating restoration within one week.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Columbia Broadcasting System News",
+        "url": "https://www.cbsnews.com/news/judge-orders-restoration-voice-of-america/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-082",
+    "date": "2026-03-25",
+    "title": "Housing Official Refers New York Attorney General Letitia James for New Criminal Prosecution",
+    "summary": "Columbia Broadcasting System News reported that Federal Housing Finance Agency Director Bill Pulte sent new criminal referrals to federal prosecutors in Miami and Chicago alleging homeowner insurance fraud by New York Attorney General Letitia James after a prior prosecution collapsed.",
+    "persons": [
+      {
+        "name": "Bill Pulte",
+        "role": "Director, Federal Housing Finance Agency"
+      },
+      {
+        "name": "Letitia James",
+        "role": "Attorney General of New York"
+      },
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "Federal Housing Finance Agency",
+      "Department of Justice",
+      "New York Office of the Attorney General"
+    ],
+    "category": "retaliation / weaponization",
+    "status": "ongoing investigation",
+    "status_basis": "Columbia Broadcasting System News confirmed Federal Housing Finance Agency Director Bill Pulte's March 25, 2026 referral letter and President Trump's Truth Social post announcing the renewed referral.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Columbia Broadcasting System News",
+        "url": "https://www.cbsnews.com/news/letitia-james-referred-prosecution-ny-florida-illinois/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-083",
+    "date": "2026-04-16",
+    "title": "President Unilaterally Selects His Own Trump National Doral Resort to Host 2026 Group of Twenty Summit",
+    "summary": "Citizens for Responsibility and Ethics in Washington reported that President Donald Trump unilaterally designated his privately owned Trump National Doral golf club in Florida to host the 2026 Group of Twenty Summit, bypassing competing host cities.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "The White House",
+      "The Trump Organization",
+      "Trump National Doral"
+    ],
+    "category": "misuse of office",
+    "status": "documented fact",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington cited President Trump's public announcement selecting Trump National Doral while retaining private ownership.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-reports/trumps-unilateral-selection-of-his-own-club-for-the-g20-puts-trump-first-while-other-cities-lose-out/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-084",
+    "date": "2026-04-29",
+    "title": "Campaign Legal Center Alleges Elon Musk Used Corporate Shell to Evade Donor Disclosures",
+    "summary": "Campaign Legal Center filed a Federal Election Commission complaint on April 29, 2026 alleging Elon Musk routed political spending through 'United States of America Incorporated' to conceal contributors in violation of federal campaign finance law.",
+    "persons": [
+      {
+        "name": "Elon Musk",
+        "role": "Senior Advisor and Political Donor"
+      }
+    ],
+    "organizations": [
+      "Campaign Legal Center",
+      "Federal Election Commission",
+      "United States of America Incorporated"
+    ],
+    "category": "campaign finance",
+    "status": "ongoing investigation",
+    "status_basis": "Campaign Legal Center publicly docketed its April 29, 2026 Federal Election Commission enforcement complaint against United States of America Incorporated",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Campaign Legal Center",
+        "url": "https://campaignlegal.org/document/clc-alleges-musk-used-corporate-shell-evade-federal-disclosure-rules"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-085",
+    "date": "2026-04-29",
+    "title": "Grand Jury Indicts Former Bureau Director James Comey Over Deleted '86 47' Seashell Post",
+    "summary": "Columbia Broadcasting System News reported that a federal grand jury indicted former Federal Bureau of Investigation Director James Comey alleging an earlier Instagram photo of seashells spelling '86 47' constituted a threat, while Acting Attorney General Todd Blanche denied President Trump directed the prosecution.",
+    "persons": [
+      {
+        "name": "James Comey",
+        "role": "Former Director, Federal Bureau of Investigation"
+      },
+      {
+        "name": "Todd Blanche",
+        "role": "Acting Attorney General"
+      },
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "Department of Justice",
+      "Federal Bureau of Investigation"
+    ],
+    "category": "retaliation / weaponization",
+    "status": "ongoing investigation",
+    "status_basis": "Columbia Broadcasting System News reported the April 2026 federal grand jury indictment and Todd Blanche's televised denial of White House direction.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Columbia Broadcasting System News",
+        "url": "https://www.cbsnews.com/news/james-comey-indictment-todd-blanche-trump/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-086",
+    "date": "2026-05-06",
+    "title": "United Airlines Sponsored Trump Freedom 250 Fund While Pursuing Historic Airline Merger",
+    "summary": "Citizens for Responsibility and Ethics in Washington reported that United Airlines quietly became a corporate sponsor of President Trump's Freedom 250 fund while exploring a mega-merger requiring federal antitrust approval.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "United Airlines",
+      "Freedom 250",
+      "Department of Justice",
+      "Department of Transportation"
+    ],
+    "category": "campaign finance",
+    "status": "documented fact",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington documented United Airlines' sponsorship of Freedom 250 alongside concurrent merger discussions.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/united-wanted-a-merger-then-it-gave-to-trumps-slush-fund/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-087",
+    "date": "2026-05-06",
+    "title": "Watchdogs Sue Federal Election Commission Over Super Political Action Committee Canvassing Coordination",
+    "summary": "Campaign Legal Center and Citizens for Responsibility and Ethics in Washington filed suit in federal court on May 6, 2026 seeking to overturn a Federal Election Commission advisory opinion enabling super political action committees such as Make America Great Again Incorporated to coordinate canvassing with campaigns.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "Campaign Legal Center",
+      "Citizens for Responsibility and Ethics in Washington",
+      "Federal Election Commission",
+      "Make America Great Again Incorporated"
+    ],
+    "category": "campaign finance",
+    "status": "ongoing investigation",
+    "status_basis": "Campaign Legal Center filed the civil complaint in the United States District Court for the District of Columbia challenging the advisory opinion.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Campaign Legal Center",
+        "url": "https://campaignlegal.org/press-releases/clc-crew-sue-federal-election-commission-strike-down-unlawful-advisory-opinion"
+      },
+      {
+        "name": "Federal Election Commission Primary Filing",
+        "url": "https://www.fec.gov/data/committee/C00892471/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-088",
+    "date": "2026-05-08",
+    "title": "President Grants Two-Year Clean Air Act Exemptions Via Email Across Thirty-Eight States",
+    "summary": "ProPublica reported that the Trump administration granted coal plants, chemical factories, and industrial facilities across thirty-eight states and Puerto Rico two-year exemptions from Clean Air Act air-quality standards based on emailed requests.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "The White House",
+      "Environmental Protection Agency"
+    ],
+    "category": "misuse of office",
+    "status": "documented fact",
+    "status_basis": "ProPublica obtained administrative records and emails showing presidential Clean Air Act exemption grants issued to major industrial facilities.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/clean-air-act-exemptions-trump-emails"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-089",
+    "date": "2026-05-08",
+    "title": "Puerto Rico Lawmakers Demand Probe After Federal Prosecutors Told to Halt Drugs-for-Votes Inquiry",
+    "summary": "ProPublica reported that lawmakers and advocates in Puerto Rico demanded legislative investigations after ProPublica revealed federal prosecutors were instructed to halt an inquiry into whether a prison drugs-for-votes scheme was linked to Governor Jenniffer Gonzalez-Colon.",
+    "persons": [
+      {
+        "name": "Jenniffer Gonzalez-Colon",
+        "role": "Governor of Puerto Rico"
+      }
+    ],
+    "organizations": [
+      "Department of Justice",
+      "Puerto Rico House of Representatives"
+    ],
+    "category": "law enforcement interference",
+    "status": "ongoing investigation",
+    "status_basis": "ProPublica documented official calls for investigation by Puerto Rico legislators following revelations that federal prosecutors were ordered to stop pursuing the lead.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/puerto-rico-trump-drugs-votes-prisons-elections-jenniffer-gonzalez-colon"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-090",
+    "date": "2026-05-11",
+    "title": "House Ethics Panel Authorizes Twenty Subpoenas in Probe of Representative Cory Mills",
+    "summary": "The United States House Committee on Ethics reported that its Investigative Subcommittee reviewing Representative Cory Mills over assault allegations, a court injunction, and financial and campaign rules authorized more than twenty subpoenas and collected thousands of documents.",
+    "persons": [
+      {
+        "name": "Cory Mills",
+        "role": "United States Representative, Florida"
+      }
+    ],
+    "organizations": [
+      "United States House Committee on Ethics"
+    ],
+    "category": "ethics violation",
+    "status": "ongoing investigation",
+    "status_basis": "Official May 11, 2026 House Committee on Ethics statement detailed over twenty subpoenas issued by the Cory Mills Investigative Subcommittee.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "United States House Committee on Ethics",
+        "url": "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-cory-mills-4/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-091",
+    "date": "2026-05-12",
+    "title": "Administration Introduces One Million Dollar Gold Card Visa Creating Pay-to-Play Immigration Access",
+    "summary": "Citizens for Responsibility and Ethics in Washington reported that the Trump administration established a Gold Card visa pathway allowing foreign applicants who make a $1 million payment to obtain expedited United States residency.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "The White House",
+      "Department of Homeland Security",
+      "Department of Commerce"
+    ],
+    "category": "misuse of office",
+    "status": "documented fact",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington analyzed official program terms requiring a $1,000,000 payment for Gold Card visa eligibility.",
+    "amount_usd": 1000000,
+    "amount_basis": "Watchdog analysis documented the $1,000,000 per-applicant payment threshold established for the Gold Card visa program.",
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/gold-card-visas-make-pay-to-play-an-official-policy-under-trump/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-092",
+    "date": "2026-05-14",
+    "title": "Department of Justice Lost Over 6,000 Years of Expertise From Politicized Firings and Resignations",
+    "summary": "Citizens for Responsibility and Ethics in Washington found that more than 600 officials representing over 6,000 years of cumulative Justice Department service departed during President Trump's second term amid firings and protest resignations.",
+    "persons": [
+      {
+        "name": "Pam Bondi",
+        "role": "Attorney General of the United States"
+      },
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "Department of Justice",
+      "Citizens for Responsibility and Ethics in Washington"
+    ],
+    "category": "law enforcement interference",
+    "status": "documented fact",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington compiled personnel records, resignation letters, and public notices cataloging over 600 departures.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/doj-has-lost-6000-years-of-expertise-because-of-agency-politicization/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-093",
+    "date": "2026-05-21",
+    "title": "Sixteen Environmental Protection Agency Appointees Received Over $2.8 Million From Chemical Sector",
+    "summary": "Citizens for Responsibility and Ethics in Washington reported that sixteen Trump-appointed Environmental Protection Agency officials disclosed receiving more than $2.8 million from chemical manufacturers and trade associations prior to proposing chemical safety rollbacks.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "Environmental Protection Agency",
+      "Office of Government Ethics"
+    ],
+    "category": "conflict of interest",
+    "status": "documented fact",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington aggregated compensation reported in the sixteen officials' public financial disclosure filings.",
+    "amount_usd": 2800000,
+    "amount_basis": "Financial disclosures documented over $2,800,000 in prior compensation from chemical firms and trade groups.",
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/epa-officials-made-millions-from-chemical-industry-before-proposed-rollbacks-of-a-potentially-lifesaving-rule/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-094",
+    "date": "2026-05-28",
+    "title": "White House Intervened to Secure $620 Million Pentagon Loan Deal for Trump Junior-Backed Startup",
+    "summary": "ProPublica reported that a senior White House aide intervened to help Vulcan Elements obtain a $620 million Department of Defense loan roughly three months after Donald Trump Junior's venture firm took an undisclosed stake, alongside $2.35 million in separate defense awards.",
+    "persons": [
+      {
+        "name": "Donald Trump Junior",
+        "role": "Partner, 1789 Capital"
+      },
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "Department of Defense",
+      "Vulcan Elements Incorporated",
+      "1789 Capital",
+      "The White House"
+    ],
+    "category": "contracting / procurement",
+    "status": "documented fact",
+    "status_basis": "ProPublica documented the White House intervention and investment timeline, alongside verified United States Spending defense contracts totaling $2,350,923.96 to Vulcan Elements Incorporated",
+    "amount_usd": 620000000,
+    "amount_basis": "Reported $620,000,000 Department of Defense loan deal arranged for Vulcan Elements Incorporated; United States Spending also shows $1,208,099.00 on FA864925P0394.",
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/donald-trump-jr-vulcan-deal-white-house"
+      },
+      {
+        "name": "United States Spending Primary Award Record",
+        "url": "https://www.usaspending.gov/award/CONT_AWD_FA864925P0394_9700_-NONE-_-NONE-"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-095",
+    "date": "2026-06-08",
+    "title": "Deputy Attorney General Office Halted Criminal Clean Water Act Probe of Senator Jim Justice Coal Empire",
+    "summary": "ProPublica reported that officials in the Office of the Deputy Attorney General ordered Environmental Protection Agency and Justice Department investigators 'pencils down' to kill a criminal pollution probe into coal companies owned by Republican Senator Jim Justice.",
+    "persons": [
+      {
+        "name": "Jim Justice",
+        "role": "United States Senator, West Virginia"
+      },
+      {
+        "name": "Jay Justice",
+        "role": "Executive, Southern Coal Corporation"
+      }
+    ],
+    "organizations": [
+      "Department of Justice",
+      "Environmental Protection Agency",
+      "Southern Coal Corporation"
+    ],
+    "category": "law enforcement interference",
+    "status": "documented fact",
+    "status_basis": "ProPublica interviewed current and former officials directly familiar with the 'pencils down' directive from the Office of the Deputy Attorney General.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/trump-jim-justice-doj-southern-coal-investigation-west-virginia"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-096",
+    "date": "2026-06-08",
+    "title": "United States Marshals Service Records Reveal $18 Million Cost for District of Columbia Deployment",
+    "summary": "Citizens for Responsibility and Ethics in Washington reported that Freedom of Information Act records from the United States Marshals Service identified more than $18 million in taxpayer costs between August 2025 and March 2026 for President Trump's federal takeover of Washington policing.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "United States Marshals Service",
+      "Department of Justice",
+      "The White House"
+    ],
+    "category": "misuse of office",
+    "status": "documented fact",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington obtained official United States Marshals Service accounting records totaling over $18,000,000.",
+    "amount_usd": 18000000,
+    "amount_basis": "Official United States Marshals Service documents disclosed via Freedom of Information Act identified over $18,000,000 in deployment expenses.",
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/u-s-marshals-service-records-show-18m-in-costs-supporting-trumps-dc-takeover/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-097",
+    "date": "2026-06-19",
+    "title": "President Unveils $400 Million Luxury Boeing 747-8 Aircraft Gifted by Qatari Government",
+    "summary": "Columbia Broadcasting System News reported that President Donald Trump unveiled a $400 million luxury Boeing 747-8 aircraft gifted by the Qatari government for use as Air Force One, sparking constitutional Foreign Emoluments Clause objections.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "The White House",
+      "Department of Defense",
+      "Government of Qatar"
+    ],
+    "category": "emoluments / foreign payments",
+    "status": "documented fact",
+    "status_basis": "Columbia Broadcasting System News documented President Trump's June 19, 2026 unveiling of the Qatari-donated Boeing 747-8 aircraft at Joint Base Andrews.",
+    "amount_usd": 400000000,
+    "amount_basis": "Columbia Broadcasting System News reported the Qatari-gifted Boeing 747-8 aircraft was valued at $400,000,000.",
+    "sources": [
+      {
+        "name": "Columbia Broadcasting System News",
+        "url": "https://www.cbsnews.com/news/air-force-one-new-plane-trump-qatar/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-098",
+    "date": "2026-07-01",
+    "title": "Freedom 250 Nonprofit Linked to Mar-a-Lago Fundraiser Benefiting Trump Properties",
+    "summary": "Citizens for Responsibility and Ethics in Washington identified that the Trump-controlled 250th-anniversary entity Freedom 250 presented a fundraising event at Mar-a-Lago from which President Donald Trump's private club profited.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "Freedom 250",
+      "Mar-a-Lago",
+      "The Trump Organization"
+    ],
+    "category": "campaign finance",
+    "status": "documented fact",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington documented event materials linking Freedom 250 to paid Mar-a-Lago fundraising proceeds.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/freedom-250-apparently-was-linked-to-a-mar-a-lago-fundraiser/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-099",
+    "date": "2026-07-10",
+    "title": "President Forces Out Remaining Members of Bipartisan Election Assistance Commission Ahead of Midterms",
+    "summary": "ProPublica reported that President Donald Trump fired Democratic commissioners Benjamin Hovland and Thomas Hicks from the federal Election Assistance Commission while Republican member Christy McCormick resigned, leaving the agency without a quorum before midterm elections.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      },
+      {
+        "name": "Benjamin Hovland",
+        "role": "Commissioner, Election Assistance Commission"
+      },
+      {
+        "name": "Thomas Hicks",
+        "role": "Commissioner, Election Assistance Commission"
+      },
+      {
+        "name": "Christy McCormick",
+        "role": "Commissioner, Election Assistance Commission"
+      }
+    ],
+    "organizations": [
+      "Election Assistance Commission",
+      "The White House"
+    ],
+    "category": "misuse of office",
+    "status": "documented fact",
+    "status_basis": "ProPublica confirmed through multiple sources that the White House removed Benjamin Hovland and Thomas Hicks in July 2026.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/federal-election-assistance-commission-trump-dismantled"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-100",
+    "date": "2026-07-20",
+    "title": "President Trump Raked In Over $117 Million in Foreign Business Revenue During First Year Back",
+    "summary": "Citizens for Responsibility and Ethics in Washington reported that President Donald Trump's personal financial disclosure revealed more than $117 million in overseas business revenue during 2025, driven primarily by licensing deals with foreign partners.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "The Trump Organization",
+      "Office of Government Ethics",
+      "The White House"
+    ],
+    "category": "emoluments / foreign payments",
+    "status": "documented fact",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington calculated over $117,000,000 in foreign-source revenue from President Trump's official financial disclosure.",
+    "amount_usd": 117000000,
+    "amount_basis": "Analysis of President Trump's official financial disclosure documented over $117,000,000 in 2025 overseas business revenue.",
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-reports/trumps-foreign-revenue-exploded-during-his-first-year-back-in-office/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-101",
+    "date": "2026-07-29",
+    "title": "Department of Justice Civil Division Claims Zero Records on President Trump's $10 Billion Tax Lawsuit",
+    "summary": "Citizens for Responsibility and Ethics in Washington reported that the Justice Department Civil Division responded to a Freedom of Information Act request by claiming it had no responsive records regarding the $10 billion Trump versus Internal Revenue Service lawsuit settlement talks.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      },
+      {
+        "name": "Donald Trump Junior",
+        "role": "Plaintiff, Trump versus Internal Revenue Service"
+      },
+      {
+        "name": "Eric Trump",
+        "role": "Plaintiff, Trump versus Internal Revenue Service"
+      }
+    ],
+    "organizations": [
+      "Department of Justice",
+      "Internal Revenue Service",
+      "Department of the Treasury",
+      "The Trump Organization"
+    ],
+    "category": "law enforcement interference",
+    "status": "official finding",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington cited the Justice Department Civil Division's formal Freedom of Information Act response reporting no responsive records.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/doj-division-that-should-have-handled-trump-irs-lawsuit-has-no-record-of-it/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-102",
+    "date": "2026-08-03",
+    "title": "Watchdogs File Ethics Complaints Over Paramount Luxury Gala Gifts to Communications Commissioners",
+    "summary": "ProPublica reported that Democracy Defenders Fund and Citizens for Responsibility and Ethics in Washington filed complaints seeking investigations after disclosures showed Paramount gave Federal Communications Commission commissioners including Olivia Trusty luxury Kennedy Center gala tickets during merger reviews.",
+    "persons": [
+      {
+        "name": "Brendan Carr",
+        "role": "Chairman, Federal Communications Commission"
+      },
+      {
+        "name": "Olivia Trusty",
+        "role": "Commissioner, Federal Communications Commission"
+      }
+    ],
+    "organizations": [
+      "Federal Communications Commission",
+      "Paramount",
+      "Warner Bros. Discovery",
+      "Citizens for Responsibility and Ethics in Washington",
+      "Democracy Defenders Fund"
+    ],
+    "category": "ethics violation",
+    "status": "ongoing investigation",
+    "status_basis": "ProPublica reviewed Olivia Trusty's financial disclosure and formal ethics complaints filed on August 3, 2026 regarding gifts received during pending Paramount mergers.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/fcc-paramount-gifts-brendan-carr-ethics-complaint-warner-bros-merger"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-103",
+    "date": "2026-08-10",
+    "title": "Dubai Luxury Real Estate Developer Paid Trump $12.5 Million While Seeking United States Data Center Deals",
+    "summary": "Citizens for Responsibility and Ethics in Washington reported that Dubai-based luxury real estate developer paid President Donald Trump $12.5 million during his first year back in office while another corporate arm pursued United States data centers backed by favorable federal policy.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      },
+      {
+        "name": "Hussain Sajwani",
+        "role": "Chairman, Dubai Luxury Real Estate Developer"
+      }
+    ],
+    "organizations": [
+      "Dubai Luxury Real Estate Developer",
+      "The Trump Organization",
+      "The White House"
+    ],
+    "category": "emoluments / foreign payments",
+    "status": "documented fact",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington cited financial disclosure entries showing $12,500,000 in payments from Dubai Luxury Real Estate Developer.",
+    "amount_usd": 12500000,
+    "amount_basis": "Financial disclosure records reviewed by the watchdog showed $12,500,000 in payments from Dubai-based luxury real estate developer.",
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/dubai-developer-paid-trump-12-5-million-while-bringing-data-centers-to-the-u-s/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-104",
+    "date": "2026-08-11",
+    "title": "Thirteen Dark Money Nonprofits Routed Record Cash to Thirty-One Super Committees in 2026 Cycle",
+    "summary": "Citizens for Responsibility and Ethics in Washington documented that thirteen opaque nonprofit groups directed record sums to thirty-one super political action committees during the 2026 election cycle, predominantly backing Senate Republican candidates.",
+    "persons": [
+      {
+        "name": "Andy Barr",
+        "role": "United States Representative, Kentucky"
+      }
+    ],
+    "organizations": [
+      "Citizens for Responsibility and Ethics in Washington",
+      "Federal Election Commission"
+    ],
+    "category": "campaign finance",
+    "status": "documented fact",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington aggregated Federal Election Commission independent expenditure and contributor filings across thirteen nonprofits.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/dark-money-network-spending-more-than-ever-in-2026-cycle/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-105",
+    "date": "2026-08-19",
+    "title": "Seventeen Environmental Protection Agency Appointees Paid $3 Million by Energy Firms Before Deregulation",
+    "summary": "Citizens for Responsibility and Ethics in Washington reported that seventeen Trump-appointed Environmental Protection Agency officials disclosed $3 million in prior compensation from oil, gas, and energy companies before pursuing broad regulatory rollbacks.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "Environmental Protection Agency",
+      "Office of Government Ethics"
+    ],
+    "category": "conflict of interest",
+    "status": "documented fact",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington tallied prior industry pay reported on federal financial disclosures for the seventeen appointees.",
+    "amount_usd": 3000000,
+    "amount_basis": "Official financial disclosures compiled by the watchdog totaled $3,000,000 in pre-government energy industry compensation.",
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/epa-officials-made-millions-from-the-energy-industry-before-pursuing-massive-deregulation-efforts/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-106",
+    "date": "2026-09-03",
+    "title": "Department of Justice Leaders Blocked Civil Rights Charges Against Immigration Agent Over Prosecutor Objection",
+    "summary": "ProPublica reported from an exclusively obtained internal email that senior Department of Justice officials in Washington quashed a federal prosecutor's plan to bring civil rights charges against an Immigration and Customs Enforcement agent over a shooting, despite the prosecutor's 'strongest possible' objections.",
+    "persons": [
+      {
+        "name": "Pam Bondi",
+        "role": "Attorney General of the United States"
+      }
+    ],
+    "organizations": [
+      "Department of Justice",
+      "Immigration and Customs Enforcement"
+    ],
+    "category": "law enforcement interference",
+    "status": "documented fact",
+    "status_basis": "ProPublica obtained the internal prosecutor email documenting headquarters leadership overruling local charging plans.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/doj-blocks-charges-ice-agent-minneapolis-julio-cesar-sosa-celis"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-107",
+    "date": "2026-09-04",
+    "title": "Classified Documents Co-Conspirator Walt Nauta Installed to Run Oval Office Operations",
+    "summary": "Citizens for Responsibility and Ethics in Washington reported that Walt Nauta, previously indicted as a co-conspirator in the Mar-a-Lago classified records case, and Chamberlain Harris were paid by political funds between terms and appointed to run Oval Office operations.",
+    "persons": [
+      {
+        "name": "Walt Nauta",
+        "role": "Oval Office Operations Official"
+      },
+      {
+        "name": "Chamberlain Harris",
+        "role": "Oval Office Operations Official"
+      },
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "The White House",
+      "Department of Justice",
+      "The Trump Organization"
+    ],
+    "category": "ethics violation",
+    "status": "documented fact",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington documented federal personnel roles, government board appointments, and prior 2023 federal indictment records.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/oval-office-operations-run-by-trump-classified-documents-co-conspirator/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-108",
+    "date": "2026-09-04",
+    "title": "Texas Attorney General Ken Paxton Omitted Rental Income and Mortgages on Senate Disclosures",
+    "summary": "ProPublica reported alongside The Texas Tribune that Republican Senate nominee and Texas Attorney General Ken Paxton appeared to omit rental income and multiple mortgages on his recent federal candidate financial disclosure reports.",
+    "persons": [
+      {
+        "name": "Ken Paxton",
+        "role": "Attorney General of Texas and United States Senate Nominee"
+      }
+    ],
+    "organizations": [
+      "Office of the Attorney General of Texas",
+      "United States Senate Select Committee on Ethics"
+    ],
+    "category": "ethics violation",
+    "status": "allegation",
+    "status_basis": "ProPublica and The Texas Tribune compared Ken Paxton's property and mortgage records against his federal Senate candidate disclosure forms.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/ken-paxton-senate-financial-disclosures-ethics-law"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-109",
+    "date": "2026-09-14",
+    "title": "Russian Oligarch Umar Kremlev Bankrolled Lavish Private-Island Wedding for Donald Trump Junior",
+    "summary": "ProPublica reported that Putin-linked Russian oligarch Umar Kremlev spent hundreds of thousands of dollars financing a three-day private-island wedding celebration in the Bahamas for Donald Trump Junior, attended by Russian associates.",
+    "persons": [
+      {
+        "name": "Donald Trump Junior",
+        "role": "Executive Vice President, The Trump Organization"
+      },
+      {
+        "name": "Umar Kremlev",
+        "role": "Russian Business Executive and Boxing Official"
+      }
+    ],
+    "organizations": [
+      "The Trump Organization"
+    ],
+    "category": "emoluments / foreign payments",
+    "status": "documented fact",
+    "status_basis": "ProPublica verified through financial records and interviews that Umar Kremlev financed island rentals and entertainment for Donald Trump Junior's May 2026 wedding.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/donald-trump-jr-wedding-bankrolled-russian-oligarch-umar-kremlev-putin"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-110",
+    "date": "2026-09-22",
+    "title": "Administration Dismantled Anti-Corruption Unit Halting Bribery Inquiry Involving Senator Susan Collins",
+    "summary": "ProPublica reported that after Federal Bureau of Investigation agents uncovered illegal campaign contributions by a defense contractor executive and prepared a bribery probe involving Senator Susan Collins, the second Trump administration dismantled the anti-corruption squad handling the case.",
+    "persons": [
+      {
+        "name": "Susan Collins",
+        "role": "United States Senator, Maine"
+      },
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "Federal Bureau of Investigation",
+      "Department of Justice",
+      "Navatek"
+    ],
+    "category": "law enforcement interference",
+    "status": "documented fact",
+    "status_basis": "ProPublica documented the dormant Federal Bureau of Investigation bribery inquiry and subsequent elimination of the responsible public-corruption squad.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/fbi-susan-collins-navatek-campaign-donations-investigation"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-111",
+    "date": "2026-09-24",
+    "title": "Trump Organization Announced Thirteen New Foreign Developments Across Nine Countries Since Re-Election",
+    "summary": "Citizens for Responsibility and Ethics in Washington documented that The Trump Organization announced thirteen new international real estate developments across nine countries following the 2024 election, expanding foreign sovereign exposure.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      },
+      {
+        "name": "Eric Trump",
+        "role": "Executive Vice President, The Trump Organization"
+      }
+    ],
+    "organizations": [
+      "The Trump Organization",
+      "Citizens for Responsibility and Ethics in Washington"
+    ],
+    "category": "emoluments / foreign payments",
+    "status": "documented fact",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington verified thirteen distinct overseas Trump-branded developments through press releases and corporate disclosures.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-reports/the-trump-organization-has-announced-13-foreign-developments-since-trump-won-back-the-presidency/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-112",
+    "date": "2026-09-29",
+    "title": "Watchdog Challenges $810 Million 'Pocket Rescission' Attempting to Bypass Congressional Appropriations",
+    "summary": "Citizens for Responsibility and Ethics in Washington reported that President Donald Trump's late-fiscal-year 'pocket rescission' proposal attempting to cancel $810 million appropriated by Congress violated the Impoundment Control Act.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      },
+      {
+        "name": "Russell Vought",
+        "role": "Director, Office of Management and Budget"
+      }
+    ],
+    "organizations": [
+      "Office of Management and Budget",
+      "The White House",
+      "United States Congress"
+    ],
+    "category": "other",
+    "status": "allegation",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington analyzed the $810,000,000 rescission package under federal appropriations and impoundment law.",
+    "amount_usd": 810000000,
+    "amount_basis": "Official budget rescission proposal sought to withhold $810,000,000 in congressionally appropriated funds. The $810,000,000 is the total of the President's September 2026 pocket-rescission proposal; the $4.9 billion figure in the same Citizens for Responsibility and Ethics in Washington report refers to the separate fiscal year 2025 pocket rescission of foreign-aid funding, not to a larger package of which this $810,000,000 is a part.",
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/three-things-you-need-to-know-about-trumps-pocket-rescission-proposal/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-113",
+    "date": "2026-10-01",
+    "title": "President Holds Between $2.9 Million and $9.5 Million in Data Center Infrastructure Stocks",
+    "summary": "Citizens for Responsibility and Ethics in Washington reported from President Donald Trump's 2026 financial disclosure that he held between $2.9 million and $9.5 million in companies owning, operating, or supplying data centers while promoting federal data-center expansion.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "The White House",
+      "Office of Government Ethics",
+      "The Trump Organization"
+    ],
+    "category": "conflict of interest",
+    "status": "documented fact",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington verified the asset values directly from President Trump's 2026 public personal financial disclosure.",
+    "amount_usd": 9500000,
+    "amount_basis": "President Trump's 2026 personal financial disclosure reported data-center related investments valued between $2,900,000 and $9,500,000.",
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/as-trump-promotes-data-centers-he-holds-millions-in-data-center-stock/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-114",
+    "date": "2026-10-09",
+    "title": "Pentagon Awarded $350 Million in Contracts to Firm Tied to Defense Official George Kollitides",
+    "summary": "ProPublica reported that the Department of Defense awarded $350 million in contracts to Alvarez & Marsal entities closely linked to senior defense procurement official George K. Kollitides II, who exited Alvarez & Marsal Capital after reporting inquiries.",
+    "persons": [
+      {
+        "name": "George K. Kollitides II",
+        "role": "Senior Procurement Official, Department of Defense"
+      }
+    ],
+    "organizations": [
+      "Department of Defense",
+      "Alvarez & Marsal Federal, Limited Liability Company",
+      "Alvarez & Marsal Capital"
+    ],
+    "category": "contracting / procurement",
+    "status": "documented fact",
+    "status_basis": "ProPublica cited federal procurement records showing $350,000,000 in contracts, corroborated by United States Spending awards to Alvarez & Marsal Federal, Limited Liability Company.",
+    "amount_usd": 350000000,
+    "amount_basis": "ProPublica documented $350,000,000 in defense contracts awarded to Alvarez & Marsal affiliates; United States Spending tracks $8,647,287.90 National Aeronautics and Space Administration and $3,179,852.16 United States International Development Finance Corporation awards.",
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/george-kollitides-pentagon-contracts-alvarez-marsal"
+      },
+      {
+        "name": "United States Spending Primary Award Record",
+        "url": "https://www.usaspending.gov/award/CONT_AWD_80HQTR26F0002_8000_47QRAA25D003C_4732"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-115",
+    "date": "2026-10-20",
+    "title": "Federal Bureau of Investigation Purge Ended Bribery Probe Involving Senator Lindsey Graham and Representative James Clyburn",
+    "summary": "ProPublica reported that a Federal Bureau of Investigation anti-corruption investigation examining potential bribery involving Senator Lindsey Graham and Representative James Clyburn went dark after the Trump administration purged bureau and Justice Department corruption units.",
+    "persons": [
+      {
+        "name": "Lindsey Graham",
+        "role": "United States Senator, South Carolina"
+      },
+      {
+        "name": "James Clyburn",
+        "role": "United States Representative, South Carolina"
+      },
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "Federal Bureau of Investigation",
+      "Department of Justice"
+    ],
+    "category": "law enforcement interference",
+    "status": "documented fact",
+    "status_basis": "ProPublica reviewed investigative records and interviews showing the South Carolina corruption investigation ceased after the 2025 agency purge.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/navatek-lindsey-graham-jim-clyburn-fbi-anti-corruption-bribery"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-116",
+    "date": "2026-10-21",
+    "title": "Secret Service Claims Zero Records Regarding Trump Second Mar-a-Lago Memecoin Gala",
+    "summary": "Citizens for Responsibility and Ethics in Washington reported that the United States Secret Service claimed it held 'no responsive records' under the Freedom of Information Act concerning President Trump's April 25, 2026 private Mar-a-Lago gala for top $TRUMP memecoin holders.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "United States Secret Service",
+      "Mar-a-Lago",
+      "The Trump Organization"
+    ],
+    "category": "other",
+    "status": "official finding",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington published the United States Secret Service's formal Freedom of Information Act response reporting zero records; third-party investors also reported over $3.8 billion in cumulative token losses.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/secret-service-claims-no-records-of-trump-memecoin-gala/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-117",
+    "date": "2026-10-23",
+    "title": "Federal Judge Rules Office of Personnel Management Violated Privacy Act With Department of Government Efficiency Access",
+    "summary": "MeriTalk reported that United States District Judge Denise Cote ruled on October 20, 2026 that the Office of Personnel Management violated the Privacy Act of 1974 by granting twenty Department of Government Efficiency personnel broad access to sensitive federal employee records.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      },
+      {
+        "name": "Denise Cote",
+        "role": "United States District Judge, Southern District of New York"
+      }
+    ],
+    "organizations": [
+      "Office of Personnel Management",
+      "Department of Government Efficiency",
+      "American Federation of Government Employees"
+    ],
+    "category": "misuse of office",
+    "status": "court ruling",
+    "status_basis": "MeriTalk quoted Judge Denise Cote's thirty-nine-page opinion ruling that granting Department of Government Efficiency personnel broad access without demonstrated need was unlawful.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "MeriTalk",
+        "url": "https://www.meritalk.com/articles/judge-rules-opm-violated-privacy-act-by-giving-doge-broad-access-to-employee-data/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-118",
+    "date": "2026-10-27",
+    "title": "Campaign Legal Center Files Complaint Alleging Illegal Direction of $479 Million Make America Great Again Incorporated Spending",
+    "summary": "Campaign Legal Center filed a Federal Election Commission complaint alleging President Donald Trump violated federal soft-money prohibitions by raising funds for and directing spending by super political action committee Make America Great Again Incorporated, which disbursed $479.7 million in the 2026 cycle.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "Campaign Legal Center",
+      "Federal Election Commission",
+      "Make America Great Again Incorporated"
+    ],
+    "category": "campaign finance",
+    "status": "ongoing investigation",
+    "status_basis": "Campaign Legal Center filed the September 2026 Federal Election Commission complaint citing Federal Election Campaign Act soft-money bans; primary filings show Make America Great Again Incorporated raised $459,383,353.86 and spent $479,691,030.00.",
+    "amount_usd": 479691030.0,
+    "amount_basis": "Federal Election Commission primary summary for Make America Great Again Incorporated (C00892471) records $479,691,030.00 in 2026-cycle disbursements. That figure is the committee's total disbursements for the entire cycle, not an amount alleged to have been illegally directed; the Campaign Legal Center complaint states no specific dollar figure for the spending it alleges President Trump illegally directed.",
+    "sources": [
+      {
+        "name": "Campaign Legal Center",
+        "url": "https://campaignlegal.org/cases-actions/demanding-accountability-president-trumps-illegal-maga-inc-spending"
+      },
+      {
+        "name": "Federal Election Commission Primary Filing",
+        "url": "https://www.fec.gov/data/committee/C00892471/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-119",
+    "date": "2026-11-05",
+    "title": "Administration Repeatedly Issued Policy Decisions Benefiting President's Foreign Business Partners",
+    "summary": "Citizens for Responsibility and Ethics in Washington documented a series of Trump administration policy decisions on data centers, tariffs, and foreign affairs that directly benefited foreign governments and companies tied to Trump financial ventures.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "The White House",
+      "The Trump Organization",
+      "Dubai Luxury Real Estate Developer"
+    ],
+    "category": "emoluments / foreign payments",
+    "status": "allegation",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington compiled administration policy actions alongside concurrent commercial payments to Trump entities.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/trumps-administration-keeps-rewarding-his-foreign-business-partners/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-120",
+    "date": "2026-11-09",
+    "title": "Biosecurity Firm XpresTest Tied to Trump Sons Won Nearly $40 Million for Overseas Ebola Screening",
+    "summary": "ProPublica reported that XpresTest, whose parent company received investment from a firm linked to Donald Trump Junior and Eric Trump months earlier, won nearly $40 million in federal health contracts despite lacking prior overseas Ebola experience.",
+    "persons": [
+      {
+        "name": "Donald Trump Junior",
+        "role": "Investor and Presidential Son"
+      },
+      {
+        "name": "Eric Trump",
+        "role": "Investor and Presidential Son"
+      }
+    ],
+    "organizations": [
+      "Department of Health and Human Services",
+      "XpresTest Incorporated",
+      "Wellness Technology Company"
+    ],
+    "category": "contracting / procurement",
+    "status": "documented fact",
+    "status_basis": "ProPublica documented the federal contract awards and investment timeline, matching a $35,536,326.68 Department of Health and Human Services award to XpresTest Incorporated on United States Spending.",
+    "amount_usd": 35536326.68,
+    "amount_basis": "Verified United States Spending Department of Health and Human Services contract to XpresTest Incorporated totaling $35,536,326.68 within the nearly $40 million package.",
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/trump-sons-xwell-xprestest-government-contracts"
+      },
+      {
+        "name": "United States Spending Primary Award Record",
+        "url": "https://www.usaspending.gov/award/CONT_AWD_75D30126C21193_7523_-NONE-_-NONE-"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-121",
+    "date": "2026-11-13",
+    "title": "Watchdog Requests Investigation Into Health Official Alicia Jackson Over Hormone Therapy Holdings",
+    "summary": "ProPublica reported that Campaign Legal Center requested an inspector general investigation into Advanced Research Projects Agency for Health director Alicia Jackson for endorsing federal hormone-therapy policy changes while holding stock in menopause-treatment companies.",
+    "persons": [
+      {
+        "name": "Alicia Jackson",
+        "role": "Director, Advanced Research Projects Agency for Health"
+      }
+    ],
+    "organizations": [
+      "Department of Health and Human Services",
+      "Advanced Research Projects Agency for Health",
+      "Campaign Legal Center"
+    ],
+    "category": "conflict of interest",
+    "status": "ongoing investigation",
+    "status_basis": "ProPublica reported that Campaign Legal Center formally petitioned the Department of Health and Human Services inspector general to investigate potential ethics violations.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/hhs-alicia-jackson-ethics-complaint"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-122",
+    "date": "2026-11-18",
+    "title": "Supreme Court Leaves Injunctions Protecting Research Grants From Viewpoint-Based Cancellation",
+    "summary": "Consortia Advancing Standards in Research Administration Information reported that the United States Supreme Court declined to hear the administration's appeal in Trump versus Thakur, preserving lower-court injunctions barring viewpoint-based cancellation of university research grants.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "Supreme Court of the United States",
+      "The White House",
+      "Department of Justice"
+    ],
+    "category": "retaliation / weaponization",
+    "status": "court ruling",
+    "status_basis": "Report confirmed the United States Supreme Court's denial of certiorari leaving protective federal court injunctions in force.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Consortia Advancing Standards in Research Administration Information",
+        "url": "https://casrai.org/news/us-supreme-court-preserves-academic-grant-protections"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-123",
+    "date": "2026-11-19",
+    "title": "Justice Department Political Appointees Delivered $500,000 Tax Leak Settlement to Trump Golf Pro",
+    "summary": "ProPublica reported that two Trump political appointees at the Department of Justice intervened to grant a $500,000 settlement to Shelby Lowman, a golf professional at Trump National Golf Club Hudson Valley—250 times the typical statutory tax-leak payout.",
+    "persons": [
+      {
+        "name": "Shelby Lowman",
+        "role": "Golf Professional, Trump National Golf Club Hudson Valley"
+      },
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "Department of Justice",
+      "Internal Revenue Service",
+      "Trump National Golf Club Hudson Valley"
+    ],
+    "category": "law enforcement interference",
+    "status": "documented fact",
+    "status_basis": "ProPublica reviewed the $2,500,000 class-action settlement records and interviews showing intervention by two Justice Department political appointees.",
+    "amount_usd": 500000,
+    "amount_basis": "ProPublica documented a $500,000 settlement payout to Shelby Lowman within a $2,500,000 five-plaintiff tax-leak settlement.",
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/irs-settlement-golf-pro-shelby-lowman"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-124",
+    "date": "2026-11-23",
+    "title": "Third $TRUMP Memecoin Gala Grants Access to Over 150 Top Buyers at Virginia Golf Club",
+    "summary": "Columbia Broadcasting System News reported from inside the third $TRUMP memecoin gala at Trump National Golf Club in Northern Virginia that more than 150 top token buyers received access to President Donald Trump, branded watches, and merchandise.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "The Trump Organization",
+      "Trump National Golf Club Washington, District of Columbia"
+    ],
+    "category": "emoluments / foreign payments",
+    "status": "documented fact",
+    "status_basis": "Columbia Broadcasting System News reviewed exclusive video and photographs from inside the November 2026 Northern Virginia golf club gala documenting special guest access tied to token holdings.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Columbia Broadcasting System News",
+        "url": "https://www.cbsnews.com/news/trump-gala-dinner-crypto-meme-coin/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-125",
+    "date": "2026-11-24",
+    "title": "Pentagon Considers Historic $15 Billion Loan for Startup Hadrian Automation Backed by Trump Junior",
+    "summary": "ProPublica reported that the Department of Defense is weighing a $15 billion loan to defense manufacturer Hadrian Automation shortly after Donald Trump Junior's venture capital firm invested in the startup, which also holds a $79.4 million defense contract.",
+    "persons": [
+      {
+        "name": "Donald Trump Junior",
+        "role": "Partner, 1789 Capital"
+      }
+    ],
+    "organizations": [
+      "Department of Defense",
+      "Hadrian Automation, Incorporated",
+      "1789 Capital"
+    ],
+    "category": "contracting / procurement",
+    "status": "ongoing investigation",
+    "status_basis": "ProPublica reviewed internal records and interviews documenting the pending $15,000,000,000 Pentagon loan evaluation and verified $79,436,000.00 defense award W911RQ26CA011.",
+    "amount_usd": 79436000,
+    "amount_basis": "Verified United States Spending Department of Defense contract W911RQ26CA011 awarded to Hadrian Automation, Incorporated ($79,436,000.00), while a $15,000,000,000 loan is under review.",
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/donald-trump-jr-hadrian-pentagon-loan"
+      },
+      {
+        "name": "United States Spending Primary Award Record",
+        "url": "https://www.usaspending.gov/award/CONT_AWD_W911RQ26CA011_9700_-NONE-_-NONE-"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-126",
+    "date": "2026-12-01",
+    "title": "Trump 2025 Inaugural Committee Ended Year With $169 Million Unspent Cash in Bank",
+    "summary": "Citizens for Responsibility and Ethics in Washington obtained tax filings showing President Donald Trump's 2025 inaugural committee closed the year with $169 million remaining in the bank after record corporate donations.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "Trump Vance Inaugural Committee",
+      "Citizens for Responsibility and Ethics in Washington",
+      "Internal Revenue Service"
+    ],
+    "category": "campaign finance",
+    "status": "documented fact",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington obtained and published the inaugural committee's official tax return reporting $169,000,000 in year-end cash.",
+    "amount_usd": 169000000,
+    "amount_basis": "Official tax filing obtained by the watchdog reported $169,000,000 remaining in the inaugural committee's accounts at year-end.",
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/crew-obtains-trumps-2025-inaugural-committee-tax-filing/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-127",
+    "date": "2026-12-02",
+    "title": "Justice Department Withholds Legal Memo Clearing Qatari Jet Gift Under Presidential Privilege",
+    "summary": "Columbia Broadcasting System News reported that the Department of Justice invoked presidential communications privilege to refuse public release of the internal legal memorandum authored under Attorney General Pam Bondi approving acceptance of Qatar's $400 million aircraft.",
+    "persons": [
+      {
+        "name": "Pam Bondi",
+        "role": "Attorney General of the United States"
+      },
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "Department of Justice",
+      "The White House",
+      "Government of Qatar"
+    ],
+    "category": "other",
+    "status": "official finding",
+    "status_basis": "Columbia Broadcasting System News confirmed the Justice Department's December 2026 formal withholding determination asserting presidential communications privilege.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Columbia Broadcasting System News",
+        "url": "https://www.cbsnews.com/news/justice-department-memo-qatar-air-force-one/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-128",
+    "date": "2026-12-02",
+    "title": "Watchdog Report Documents Federal Funding Retaliation Against Democratic States and Rewards for Allies",
+    "summary": "Citizens for Responsibility and Ethics in Washington published a comprehensive report documenting how the Trump administration withheld federal funds and directed enforcement actions against Democratic-governed states while rewarding aligned states.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "The White House",
+      "Office of Management and Budget",
+      "Citizens for Responsibility and Ethics in Washington"
+    ],
+    "category": "retaliation / weaponization",
+    "status": "allegation",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington compiled federal funding cuts, enforcement actions, and grant allocations showing partisan disparities.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Citizens for Responsibility and Ethics in Washington",
+        "url": "https://www.citizensforethics.org/reports-investigations/crew-reports/trumps-federal-favoritism-retaliation-for-blue-states-rewards-for-red/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-129",
+    "date": "2026-12-03",
+    "title": "Government Accountability Office Finds Housing Agency Takeover of Science Headquarters Lacks Savings Data",
+    "summary": "Government Executive reported that a Government Accountability Office review found the Department of Housing and Urban Development's expedited takeover of the National Science Foundation headquarters lacked clear evidence of promised cost savings.",
+    "persons": [
+      {
+        "name": "Donald Trump",
+        "role": "President of the United States"
+      }
+    ],
+    "organizations": [
+      "Department of Housing and Urban Development",
+      "National Science Foundation",
+      "Government Accountability Office"
+    ],
+    "category": "contracting / procurement",
+    "status": "official finding",
+    "status_basis": "Government Executive cited the December 2026 Government Accountability Office audit finding cost savings were 'unclear' and agency officials received one day's notice.",
+    "amount_usd": null,
+    "amount_basis": null,
+    "sources": [
+      {
+        "name": "Government Executive",
+        "url": "https://www.govexec.com/management/2026/12/huds-expedited-takeover-former-nsf-hq-unclear-cost-savings-gao-says/417553/"
+      }
+    ]
+  },
+  {
+    "id": "CASE-2026-130",
+    "date": "2026-12-04",
+    "title": "Commerce Department Paid $35 Million to Trump Junior-Linked Vulcan Elements Despite Missed Benchmarks",
+    "summary": "ProPublica reported that the Department of Commerce disbursed a $35 million federal payment to rare-earth startup Vulcan Elements, linked to Donald Trump Junior's investment firm, even though the company had not met program requirements.",
+    "persons": [
+      {
+        "name": "Donald Trump Junior",
+        "role": "Partner, 1789 Capital"
+      }
+    ],
+    "organizations": [
+      "Department of Commerce",
+      "Vulcan Elements Incorporated",
+      "1789 Capital"
+    ],
+    "category": "contracting / procurement",
+    "status": "documented fact",
+    "status_basis": "ProPublica reviewed government documents and interviews confirming the $35,000,000 disbursement despite unmet statutory or program milestones.",
+    "amount_usd": 35000000,
+    "amount_basis": "ProPublica verified through government records that the Department of Commerce paid $35,000,000 to Vulcan Elements Incorporated",
+    "sources": [
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/vulcan-elements-donald-trump-jr-government-payment"
+      },
+      {
+        "name": "United States Spending Primary Award Record",
+        "url": "https://www.usaspending.gov/award/CONT_AWD_FA864925P0394_9700_-NONE-_-NONE-"
+      }
+    ]
+  }
+]
