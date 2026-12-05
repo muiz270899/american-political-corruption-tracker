@@ -65,6 +65,7 @@ Each record in `data/entries.json` contains:
 4. **Explicit Labeling & Presumption of Innocence:** Allegations are labeled strictly as `allegation`, and the presumption-of-innocence disclaimer remains permanently displayed.
 5. **Plain Full-Word English Interface:** Interface labels, filters, and dates use complete English words without abbreviations.
 6. **Range Convention:** Where a cited source reports a dollar figure as a range (for example a financial-disclosure band), `amount_usd` records the documented lower bound of the range, and `amount_basis` states the full range.
+7. **Date Convention:** `date` records the date of the reported event where the source documents a discrete event date. Where a report documents ongoing, cumulative, or previously unreported conduct without a single documented event date, `date` records the date of the report.
 
 ---
 
