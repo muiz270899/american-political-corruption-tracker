@@ -64,6 +64,7 @@ Each record in `data/entries.json` contains:
 3. **Original Summaries With Prominent Attribution:** Summaries are written in original prose, avoid copying article text beyond short attributed quotes, and link directly to the source reporting and filings.
 4. **Explicit Labeling & Presumption of Innocence:** Allegations are labeled strictly as `allegation`, and the presumption-of-innocence disclaimer remains permanently displayed.
 5. **Plain Full-Word English Interface:** Interface labels, filters, and dates use complete English words without abbreviations.
+6. **Range Convention:** Where a cited source reports a dollar figure as a range (for example a financial-disclosure band), `amount_usd` records the documented lower bound of the range, and `amount_basis` states the full range.
 
 ---
 
