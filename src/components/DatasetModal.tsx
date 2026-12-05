@@ -45,7 +45,7 @@ export const DatasetModal: React.FC<DatasetModalProps> = ({ isOpen, onClose, ent
             <div className="flex items-start justify-between gap-4 border-b border-slate-200 pb-4">
               <div>
                 <p className="text-xs font-medium text-blue-700">
-                  Public Data Release · Massachusetts Institute of Technology License
+                  Public Data Release · MIT License
                 </p>
                 <h2 id="dataset-modal-title" className="font-display mt-1 text-2xl font-bold text-slate-900">
                   Download Verified Public Dataset

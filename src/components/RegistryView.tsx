@@ -420,11 +420,11 @@ export const RegistryView: React.FC<RegistryViewProps> = ({
                           className="font-medium text-slate-800 underline decoration-slate-300 underline-offset-2 hover:text-blue-700 hover:decoration-blue-600"
                         >
                           {p.name}
+                          {pIdx < entry.persons.length - 1 ? ',' : ''}
                         </button>
-                        {pIdx < entry.persons.length - 1 && <span className="text-slate-400">,</span>}
                       </React.Fragment>
                     ))}
-                    <span className="text-slate-300" aria-hidden="true">
+                    <span className="text-slate-400" aria-hidden="true">
                       ·
                     </span>
                     <button

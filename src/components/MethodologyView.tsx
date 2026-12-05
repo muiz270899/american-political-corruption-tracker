@@ -215,7 +215,8 @@ export const MethodologyView: React.FC = () => {
           <ol className="mt-4 list-decimal space-y-2.5 pl-5 text-sm leading-relaxed text-slate-600">
             <li>
               Read the Layer One investigative report or official statement completely and confirm the event date is
-              January 20, 2025 or later.
+              January 20, 2025 or later. Where the report documents no single event date — for ongoing, cumulative, or
+              previously unreported conduct — use the date of the report.
             </li>
             <li>
               Cross-check financial figures, committee names, or federal contracts against Layer Two primary databases
