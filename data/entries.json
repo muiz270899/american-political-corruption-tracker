@@ -1,7 +1,7 @@
 [
   {
     "id": "CASE-2025-001",
-    "date": "2025-01-22",
+    "date": "2025-01-21",
     "title": "President Donald Trump Grants Full Pardon to Silk Road Founder Ross Ulbricht",
     "summary": "The Guardian reported that President Donald Trump issued a full and unconditional pardon to Ross Ulbricht, who had been serving a life sentence since 2015 for operating the Silk Road illicit online marketplace.",
     "persons": [
@@ -752,7 +752,7 @@
     "status": "documented fact",
     "status_basis": "ProPublica obtained official financial disclosure forms documenting Pam Bondi's April 2, 2025 sale of $1,000,001 to $5,000,000 in shares.",
     "amount_usd": 1000001,
-    "amount_basis": "Pam Bondi's Office of Government Ethics filing disclosed stock sales valued between $1,000,001 and $5,000,000 on April 2, 2025.",
+    "amount_basis": "Pam Bondi's Office of Government Ethics filing disclosed stock sales valued between $1,000,001 and $5,000,000 on April 2, 2025. Where a source reports a range, the documented lower bound is recorded as the amount.",
     "sources": [
       {
         "name": "ProPublica",
@@ -784,8 +784,8 @@
     "category": "conflict of interest",
     "status": "documented fact",
     "status_basis": "ProPublica cited federal court filings and Chris Young's financial disclosure documenting his concurrent compensation from Elon Musk.",
-    "amount_usd": 1000000,
-    "amount_basis": "Financial disclosure reviewed by ProPublica reported annual private compensation between $100,001 and $1,000,000.",
+    "amount_usd": 100001,
+    "amount_basis": "Financial disclosure reviewed by ProPublica reported annual private compensation between $100,001 and $1,000,000. Where a source reports a range, the documented lower bound is recorded as the amount.",
     "sources": [
       {
         "name": "ProPublica",
@@ -851,8 +851,8 @@
     "category": "conflict of interest",
     "status": "documented fact",
     "status_basis": "ProPublica reviewed Sean Duffy's Office of Government Ethics transaction disclosures detailing February 11 and February 13, 2025 stock sales.",
-    "amount_usd": 600000,
-    "amount_basis": "Office of Government Ethics filings reported sales between $75,000 and $600,000 on February 11 plus up to $50,000 on February 13.",
+    "amount_usd": 75000,
+    "amount_basis": "Office of Government Ethics filings reported sales between $75,000 and $600,000 on February 11 plus up to $50,000 on February 13. Where a source reports a range, the documented lower bound is recorded as the amount.",
     "sources": [
       {
         "name": "ProPublica",
@@ -1012,7 +1012,7 @@
     "id": "CASE-2025-034",
     "date": "2025-06-13",
     "title": "Leonard Leo Firm Continues Collecting Tens of Millions From Aligned Dark Money Network",
-    "summary": "Citizens for Responsibility and Ethics in Washington reported that tax filings show a for-profit firm tied to conservative judicial strategist Leonard Leo continued collecting tens of millions of dollars from aligned dark-money nonprofits, including America First Policy Institute ($51.06 million revenue in 2024 Form 990) and Heritage Foundation ($133.87 million).",
+    "summary": "Citizens for Responsibility and Ethics in Washington reported that tax filings show CRC Advisors, the for-profit consulting firm tied to conservative judicial strategist Leonard Leo, brought in more than $33 million in the period roughly covering 2023 from the aligned dark-money network Leo himself helps run. More than $26 million of that total came from organizations tied to Leo, and the largest single payer, The 85 Fund, accounted for $24.9 million.",
     "persons": [
       {
         "name": "Leonard Leo",
@@ -1020,28 +1020,20 @@
       }
     ],
     "organizations": [
-      "Marble Freedom Trust",
-      "The Concord Fund",
-      "America First Policy Institute",
-      "The Heritage Foundation"
+      "CRC Advisors",
+      "The 85 Fund",
+      "Federalist Society",
+      "Heritage Action for America"
     ],
     "category": "campaign finance",
     "status": "documented fact",
-    "status_basis": "Citizens for Responsibility and Ethics in Washington analyzed Internal Revenue Service Form 990 tax returns alongside ProPublica Nonprofit Explorer primary filings.",
-    "amount_usd": 51061493,
-    "amount_basis": "ProPublica Nonprofit Explorer 2024 Form 990 for aligned group America First Policy Institute reports $51,061,493 in annual revenue (Employer Identification Number 85-4202763).",
+    "status_basis": "Citizens for Responsibility and Ethics in Washington documented the payments from Internal Revenue Service Form 990 tax filings by the paying organizations.",
+    "amount_usd": 33000000,
+    "amount_basis": "Citizens for Responsibility and Ethics in Washington's analysis of tax filings reported that CRC Advisors brought in more than $33,000,000 in the period roughly covering 2023; more than $26,000,000 of that total came from organizations tied to Leonard Leo himself, and The 85 Fund alone accounted for $24,900,000. The documented floor of the reported total is recorded here.",
     "sources": [
       {
         "name": "Citizens for Responsibility and Ethics in Washington",
         "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/leonard-leos-firm-continues-to-rake-in-millions-from-his-own-dark-money-network/"
-      },
-      {
-        "name": "ProPublica Nonprofit Explorer Form 990 Record",
-        "url": "https://projects.propublica.org/nonprofits/organizations/854202763"
-      },
-      {
-        "name": "ProPublica Nonprofit Explorer Form 990 Record",
-        "url": "https://projects.propublica.org/nonprofits/organizations/237327730"
       }
     ]
   },
@@ -1138,7 +1130,7 @@
   },
   {
     "id": "CASE-2025-038",
-    "date": "2025-07-08",
+    "date": "2025-05-08",
     "title": "Four Senators Purchased Artificial Intelligence Stocks While Senate Considered Deregulation",
     "summary": "Citizens for Responsibility and Ethics in Washington reported that Senators Shelley Moore Capito, Jerry Moran, John Fetterman, and John Boozman disclosed family purchases of Google, Nvidia, Meta, or Amazon shares while the Senate weighed artificial intelligence deregulation.",
     "persons": [
@@ -1193,8 +1185,8 @@
     "category": "conflict of interest",
     "status": "documented fact",
     "status_basis": "Citizens for Responsibility and Ethics in Washington analyzed nearly 120 executive branch financial disclosures filed with the Office of Government Ethics.",
-    "amount_usd": 2350000,
-    "amount_basis": "Watchdog review of financial disclosures found combined crypto reserve asset holdings between $875,000 and $2,350,000.",
+    "amount_usd": 875000,
+    "amount_basis": "Watchdog review of financial disclosures found combined crypto reserve asset holdings between $875,000 and $2,350,000. Where a source reports a range, the documented lower bound is recorded as the amount.",
     "sources": [
       {
         "name": "Citizens for Responsibility and Ethics in Washington",
@@ -1285,8 +1277,8 @@
     "category": "conflict of interest",
     "status": "documented fact",
     "status_basis": "Citizens for Responsibility and Ethics in Washington documented the stock ranges directly from White House officials' public financial disclosures.",
-    "amount_usd": 2250000,
-    "amount_basis": "Disclosures analyzed by Citizens for Responsibility and Ethics in Washington showed combined oil stock holdings up to $2,250,000.",
+    "amount_usd": 820036,
+    "amount_basis": "Disclosures analyzed by Citizens for Responsibility and Ethics in Washington showed combined oil stock holdings between $820,036 and $2,250,000. Where a source reports a range, the documented lower bound is recorded as the amount.",
     "sources": [
       {
         "name": "Citizens for Responsibility and Ethics in Washington",
@@ -2910,7 +2902,7 @@
     "status": "documented fact",
     "status_basis": "ProPublica documented the White House intervention and investment timeline, alongside verified United States Spending defense contracts totaling $2,350,923.96 to Vulcan Elements Incorporated",
     "amount_usd": 620000000,
-    "amount_basis": "Reported $620,000,000 Department of Defense loan deal arranged for Vulcan Elements Incorporated; United States Spending also shows $1,208,099.00 on FA864925P0394.",
+    "amount_basis": "Reported $620,000,000 Department of Defense loan announced in November 2025 for Vulcan Elements Incorporated (a repayable loan, not a grant or contract expenditure); United States Spending also shows $1,208,099.00 on FA864925P0394.",
     "sources": [
       {
         "name": "ProPublica",
@@ -3496,8 +3488,8 @@
     "category": "conflict of interest",
     "status": "documented fact",
     "status_basis": "Citizens for Responsibility and Ethics in Washington verified the asset values directly from President Trump's 2026 public personal financial disclosure.",
-    "amount_usd": 9500000,
-    "amount_basis": "President Trump's 2026 personal financial disclosure reported data-center related investments valued between $2,900,000 and $9,500,000.",
+    "amount_usd": 2900000,
+    "amount_basis": "President Trump's 2026 personal financial disclosure reported data-center related investments valued between $2,900,000 and $9,500,000. Where a source reports a range, the documented lower bound is recorded as the amount.",
     "sources": [
       {
         "name": "Citizens for Responsibility and Ethics in Washington",
@@ -4011,15 +4003,11 @@
     "status": "documented fact",
     "status_basis": "ProPublica reviewed government documents and interviews confirming the $35,000,000 disbursement despite unmet statutory or program milestones.",
     "amount_usd": 35000000,
-    "amount_basis": "ProPublica verified through government records that the Department of Commerce paid $35,000,000 to Vulcan Elements Incorporated",
+    "amount_basis": "ProPublica verified through government records that the Department of Commerce paid $35,000,000 to Vulcan Elements Incorporated as the first tranche of a $50,000,000 Commerce Department award; unlocking that tranche required $50,000,000 in equipment spending, and the company spent about $42,000,000 before the department granted a waiver.",
     "sources": [
       {
         "name": "ProPublica",
         "url": "https://www.propublica.org/article/vulcan-elements-donald-trump-jr-government-payment"
-      },
-      {
-        "name": "United States Spending Primary Award Record",
-        "url": "https://www.usaspending.gov/award/CONT_AWD_FA864925P0394_9700_-NONE-_-NONE-"
       }
     ]
   }
