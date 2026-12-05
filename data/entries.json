@@ -97,7 +97,7 @@
     "id": "CASE-2025-004",
     "date": "2025-02-11",
     "title": "SpaceX Regulator at Federal Aviation Administration Placed Under Elon Musk Cost-Cutting Scrutiny",
-    "summary": "ProPublica reported that after the Federal Aviation Administration grounded Starship launches and proposed $633,000 in safety fines against Space Exploration Technologies Corporation, Chief Executive Officer Elon Musk assumed authority over federal deregulation and cuts through the Department of Government Efficiency.",
+    "summary": "ProPublica reported that after the Federal Aviation Administration grounded Starship launches and proposed $633,009 in safety fines against Space Exploration Technologies Corporation, Chief Executive Officer Elon Musk assumed authority over federal deregulation and cuts through the Department of Government Efficiency.",
     "persons": [
       {
         "name": "Elon Musk",
@@ -116,12 +116,16 @@
     "category": "conflict of interest",
     "status": "allegation",
     "status_basis": "ProPublica documented the regulatory enforcement history alongside Elon Musk's public threats against the Federal Aviation Administration while leading federal budget cuts.",
-    "amount_usd": 633000,
-    "amount_basis": "The Federal Aviation Administration had proposed $633,000 in safety fines against Space Exploration Technologies Corporation prior to the second term.",
+    "amount_usd": 633009,
+    "amount_basis": "The Federal Aviation Administration had proposed $633,009 in safety fines against Space Exploration Technologies Corporation prior to the second term.",
     "sources": [
       {
         "name": "ProPublica",
         "url": "https://www.propublica.org/article/elon-musk-spacex-doge-faa-ast-regulation-spaceflight-trump"
+      },
+      {
+        "name": "Federal Aviation Administration",
+        "url": "https://www.faa.gov/newsroom/faa-proposes-633009-civil-penalties-against-spacex"
       }
     ]
   },
@@ -851,8 +855,8 @@
     "category": "conflict of interest",
     "status": "documented fact",
     "status_basis": "ProPublica reviewed Sean Duffy's Office of Government Ethics transaction disclosures detailing February 11 and February 13, 2025 stock sales.",
-    "amount_usd": 75000,
-    "amount_basis": "Office of Government Ethics filings reported sales between $75,000 and $600,000 on February 11 plus up to $50,000 on February 13. Where a source reports a range, the documented lower bound is recorded as the amount.",
+    "amount_usd": 90000,
+    "amount_basis": "Office of Government Ethics filings reported sales of 34 stocks worth between $90,000 and $650,000 in total on February 11 and February 13, 2025 — between $75,000 and $600,000 on February 11 plus up to $50,000 more on February 13. Where a source reports a range, the documented lower bound is recorded as the amount.",
     "sources": [
       {
         "name": "ProPublica",
@@ -3346,7 +3350,7 @@
   },
   {
     "id": "CASE-2026-109",
-    "date": "2026-09-14",
+    "date": "2026-05-22",
     "title": "Russian Oligarch Umar Kremlev Bankrolled Lavish Private-Island Wedding for Donald Trump Junior",
     "summary": "ProPublica reported that Putin-linked Russian oligarch Umar Kremlev spent hundreds of thousands of dollars financing a three-day private-island wedding celebration in the Bahamas for Donald Trump Junior, attended by Russian associates.",
     "persons": [
