@@ -1,0 +1,187 @@
+{
+  "fec_committees": [
+    {
+      "committee_id": "C00892471",
+      "name": "MAGA INC.",
+      "cycle": 2026,
+      "receipts": 459383353.86,
+      "disbursements": 479691030.0,
+      "cash_on_hand_end_period": 3492319.81,
+      "url": "https://www.fec.gov/data/committee/C00892471/"
+    },
+    {
+      "committee_id": "C00788075",
+      "name": "CHANGE NEW YORK - SAVE AMERICA PAC",
+      "cycle": 2026,
+      "receipts": 0.0,
+      "disbursements": 0.0,
+      "cash_on_hand_end_period": 293.2,
+      "url": "https://www.fec.gov/data/committee/C00788075/"
+    },
+    {
+      "committee_id": "C00003418",
+      "name": "REPUBLICAN NATIONAL COMMITTEE",
+      "cycle": 2026,
+      "receipts": 355739434.86,
+      "disbursements": 352032153.69,
+      "cash_on_hand_end_period": 41772429.16,
+      "url": "https://www.fec.gov/data/committee/C00003418/"
+    }
+  ],
+  "usaspending_awards": [
+    {
+      "vendor_query": "SPACE EXPLORATION TECHNOLOGIES",
+      "award_id": "FA881126FB026",
+      "recipient_name": "SPACE EXPLORATION TECHNOLOGIES CORP.",
+      "amount_usd": 1155448697.0,
+      "agency": "Department of Defense",
+      "start_date": "2026-07-28",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA881126FB026_9700_FA881124DB003_9700"
+    },
+    {
+      "vendor_query": "PALANTIR TECHNOLOGIES",
+      "award_id": "12314426F0126",
+      "recipient_name": "PALANTIR TECHNOLOGIES INC.",
+      "amount_usd": 94687811.42,
+      "agency": "Department of Agriculture",
+      "start_date": "2026-04-18",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_12314426F0126_1205_12314426A0009_1205"
+    },
+    {
+      "vendor_query": "GEO GROUP",
+      "award_id": "70CDCR25FR0000127",
+      "recipient_name": "B.I. INCORPORATED",
+      "amount_usd": 228516114.69,
+      "agency": "Department of Homeland Security",
+      "start_date": "2025-09-30",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70CDCR25FR0000127_7012_70CDCR25D00000062_7012"
+    },
+    {
+      "vendor_query": "CORECIVIC",
+      "award_id": "70CDCR25FR0000122",
+      "recipient_name": "CORECIVIC, INC.",
+      "amount_usd": 112137175.37,
+      "agency": "Department of Homeland Security",
+      "start_date": "2025-09-01",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70CDCR25FR0000122_7012_70CDCR25D00000010_7012"
+    },
+    {
+      "vendor_query": "ALVAREZ & MARSAL",
+      "award_id": "80HQTR26F0002",
+      "recipient_name": "ALVAREZ & MARSAL FEDERAL, LLC",
+      "amount_usd": 8647287.9,
+      "agency": "National Aeronautics and Space Administration",
+      "start_date": "2026-06-18",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_80HQTR26F0002_8000_47QRAA25D003C_4732"
+    },
+    {
+      "vendor_query": "ALVAREZ & MARSAL",
+      "award_id": "77344426F0092",
+      "recipient_name": "ALVAREZ & MARSAL FEDERAL, LLC",
+      "amount_usd": 3179852.16,
+      "agency": "U.S. International Development Finance Corporation",
+      "start_date": "2026-08-12",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_77344426F0092_7700_47QRAA25D003C_4732"
+    },
+    {
+      "vendor_query": "ALVAREZ & MARSAL",
+      "award_id": "15JC1V26P00000345",
+      "recipient_name": "ALVAREZ & MARSAL DISPUTES AND INVESTIGATIONS, LLC",
+      "amount_usd": 249854.0,
+      "agency": "Department of Justice",
+      "start_date": "2026-04-08",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_15JC1V26P00000345_1501_-NONE-_-NONE-"
+    },
+    {
+      "vendor_query": "VULCAN ELEMENTS",
+      "award_id": "FA864925P0394",
+      "recipient_name": "VULCAN ELEMENTS INC.",
+      "amount_usd": 1208099.0,
+      "agency": "Department of Defense",
+      "start_date": "2025-09-29",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA864925P0394_9700_-NONE-_-NONE-"
+    },
+    {
+      "vendor_query": "VULCAN ELEMENTS",
+      "award_id": "SP800025C0004",
+      "recipient_name": "VULCAN ELEMENTS INC.",
+      "amount_usd": 894681.0,
+      "agency": "Department of Defense",
+      "start_date": "2025-05-01",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_SP800025C0004_9700_-NONE-_-NONE-"
+    },
+    {
+      "vendor_query": "VULCAN ELEMENTS",
+      "award_id": "W5170125CA029",
+      "recipient_name": "VULCAN ELEMENTS INC.",
+      "amount_usd": 248143.96,
+      "agency": "Department of Defense",
+      "start_date": "2025-03-10",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_W5170125CA029_9700_-NONE-_-NONE-"
+    },
+    {
+      "vendor_query": "HADRIAN",
+      "award_id": "W911RQ26CA011",
+      "recipient_name": "HADRIAN AUTOMATION, INC.",
+      "amount_usd": 79436000.0,
+      "agency": "Department of Defense",
+      "start_date": "2026-03-17",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_W911RQ26CA011_9700_-NONE-_-NONE-"
+    },
+    {
+      "vendor_query": "XPRESTEST",
+      "award_id": "75D30126C21193",
+      "recipient_name": "XPRESTEST INC.",
+      "amount_usd": 35536326.68,
+      "agency": "Department of Health and Human Services",
+      "start_date": "2026-07-06",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_75D30126C21193_7523_-NONE-_-NONE-"
+    },
+    {
+      "vendor_query": "SAFE AMERICA MEDIA",
+      "award_id": "70RDA225FR0000034",
+      "recipient_name": "SAFE AMERICA MEDIA LLC",
+      "amount_usd": 65000000.0,
+      "agency": "Department of Homeland Security",
+      "start_date": "2025-08-22",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70RDA225FR0000034_7001_70RDA225D00000004_7001"
+    },
+    {
+      "vendor_query": "SAFE AMERICA MEDIA",
+      "award_id": "70RDA225FR0000009",
+      "recipient_name": "SAFE AMERICA MEDIA LLC",
+      "amount_usd": 62825854.32,
+      "agency": "Department of Homeland Security",
+      "start_date": "2025-02-19",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70RDA225FR0000009_7001_70RDA225D00000004_7001"
+    },
+    {
+      "vendor_query": "SAFE AMERICA MEDIA",
+      "award_id": "70CMSW25FR0000082",
+      "recipient_name": "SAFE AMERICA MEDIA LLC",
+      "amount_usd": 15000000.0,
+      "agency": "Department of Homeland Security",
+      "start_date": "2025-08-15",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70CMSW25FR0000082_7012_70RDA225D00000004_7001"
+    }
+  ],
+  "nonprofits": [
+    {
+      "name": "America First Policy Institute",
+      "ein": 854202763,
+      "tax_prd_yr": 2024,
+      "totrevenue": 51061493,
+      "totfuncexpns": 37889561,
+      "url": "https://projects.propublica.org/nonprofits/organizations/854202763"
+    },
+    {
+      "name": "Heritage Foundation",
+      "ein": 237327730,
+      "tax_prd_yr": 2024,
+      "totrevenue": 133868147,
+      "totfuncexpns": 142200535,
+      "url": "https://projects.propublica.org/nonprofits/organizations/237327730"
+    }
+  ],
+  "court_dockets": []
+}
