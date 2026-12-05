@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>American Political Corruption Tracker — Public Record Database (January 20, 2025 to the Present)</title>
+    <meta name="description" content="Open-source public database of 130 verified cases of alleged corruption, conflicts of interest, and abuses of power from January 20, 2025 to the present, cross-referenced with primary government filings for poidh bounty 1577." />
+    <meta property="og:title" content="American Political Corruption Tracker — poidh Bounty 1577" />
+    <meta property="og:description" content="Searchable, two-layer verified public database documenting 130 entries across investigative reporting and primary government records from January 20, 2025 to the present. Built for poidh bounty 1577." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="./og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="675" />
+    <meta property="og:image:alt" content="American Political Corruption Tracker editorial broadsheet archive card featuring United States Capitol engraving and poidh bounty 1577 stamp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="American Political Corruption Tracker — poidh Bounty 1577" />
+    <meta name="twitter:description" content="Two-layer open-source database linking investigative watchdog reporting with primary government filings from January 20, 2025 to the present." />
+    <meta name="twitter:image" content="./og-image.jpg" />
+    <meta name="twitter:image:alt" content="American Political Corruption Tracker built for poidh bounty 1577" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Dataset",
+        "name": "American Political Corruption Tracker",
+        "description": "Structured public-interest database of alleged corruption, conflicts of interest, and abuses of power from January 20, 2025 to the present, cross-referenced with Federal Election Commission, United States Spending, House Ethics, and nonprofit tax records. Built for poidh bounty 1577.",
+        "license": "https://opensource.org/licenses/MIT",
+        "temporalCoverage": "2025-01-20/2026-12-04",
+        "isAccessibleForFree": true,
+        "keywords": [
+          "American Political Corruption Tracker",
+          "public integrity",
+          "campaign finance",
+          "conflicts of interest",
+          "Federal Election Commission",
+          "United States Spending",
+          "poidh bounty 1577"
+        ],
+        "distribution": [
+          {
+            "@type": "DataDownload",
+            "encodingFormat": "application/json",
+            "contentUrl": "./data/entries.json"
+          },
+          {
+            "@type": "DataDownload",
+            "encodingFormat": "text/csv",
+            "contentUrl": "./data/entries.csv"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased selection:bg-blue-700 selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
