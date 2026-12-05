@@ -228,6 +228,10 @@ export const MethodologyView: React.FC = () => {
               <span className="font-mono-tabular text-slate-900">data/entries.csv</span>.
             </li>
             <li>
+              When a source reports a dollar figure as a range, record the documented lower bound of the range as the
+              amount and state the full range in the basis.
+            </li>
+            <li>
               Run <span className="font-mono-tabular text-slate-900">python3 tools/validate.py</span> to verify schema
               compliance, file parity, and live Hypertext Transfer Protocol status 200 for every source hyperlink.
             </li>
@@ -248,7 +252,7 @@ export const MethodologyView: React.FC = () => {
           </h3>
           <div className="mt-3 overflow-hidden rounded-lg border border-slate-200">
             <img
-              src="/src/assets/images/og_bounty_1577_1796424600441.jpg"
+              src="/src/assets/images/og-image.jpg"
               alt="American Political Corruption Tracker Open Graph share card showing poidh bounty 1577 stamp and United States Capitol engraving"
               referrerPolicy="no-referrer"
               className="w-full object-cover"
